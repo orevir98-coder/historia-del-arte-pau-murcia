@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historia del arte · Guía y archivo PAU Región de Murcia</title>
+  <meta name="description" content="Aplicación académica de Historia del arte adaptada a la PAU de la Región de Murcia: periodos y esquemas, catálogo de 66 obras comentadas, comparador visual, glosario ilustrado y entrenamiento PAU." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231B3B5A'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial,sans-serif' font-size='16' font-weight='700' fill='%23FFFFFF'%3EHA%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#periodos" class="brand" data-nav="periodos">
+        <span class="brand-title">Historia del arte</span>
+        <span class="brand-sub">PAU Región de Murcia</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir navegación" aria-expanded="false">
+        Menú
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Secciones principales">
+        <button type="button" class="nav-link is-active" data-section="periodos">Periodos y estilos</button>
+        <button type="button" class="nav-link" data-section="catalogo">Catálogo de obras</button>
+        <button type="button" class="nav-link" data-section="comparador">Comparador visual</button>
+        <button type="button" class="nav-link" data-section="glosario">Glosario ilustrado</button>
+        <button type="button" class="nav-link" data-section="tests">Tests y entrenamiento PAU</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <!-- Cabecera editorial compacta (abre directamente al espacio de trabajo) -->
+    <section class="masthead" aria-label="Resumen del archivo">
+      <div class="masthead-text">
+        <h1>Archivo académico de Historia del arte</h1>
+        <p class="masthead-lead">Repertorio universitario y preparación integral de la PAU (Región de Murcia): 14 bloques estilísticos, 66 obras comentadas, 8 comparativas oficiales, vocabulario ilustrado y simuladores de examen.</p>
+      </div>
+      <dl class="masthead-metrics" aria-label="Cifras del catálogo">
+        <div>
+          <dt>Obras PAU</dt>
+          <dd id="metric-pau">56</dd>
+        </div>
+        <div>
+          <dt>Obras emblemáticas</dt>
+          <dd id="metric-emb">10</dd>
+        </div>
+        <div>
+          <dt>Comparativas PAU</dt>
+          <dd>8</dd>
+        </div>
+        <div>
+          <dt>Términos oficiales</dt>
+          <dd id="metric-gloss">60</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- SECCIÓN 1: Periodos, estilos y esquemas visuales -->
+    <section id="section-periodos" class="app-section is-active" aria-labelledby="heading-periodos">
+      <div class="section-head">
+        <h2 id="heading-periodos">Periodos, estilos y esquemas visuales</h2>
+        <p>Recorrido cronológico desde la Antigüedad clásica hasta el arte contemporáneo con análisis por disciplina y diagramas estructurales interactivos.</p>
+      </div>
+
+      <div class="periods-layout">
+        <aside class="periods-rail" aria-label="Índice cronológico de periodos">
+          <div id="periods-list" class="periods-list"></div>
+        </aside>
+        <article id="period-detail" class="period-detail" aria-live="polite"></article>
+      </div>
+
+      <div class="schemas-panel">
+        <div class="schemas-header">
+          <h3>Esquemas conceptuales interactivos</h3>
+          <div id="schema-tabs" class="segmented-control" role="tablist" aria-label="Selector de esquemas visuales"></div>
+        </div>
+        <div id="schema-stage" class="schema-stage"></div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: Catálogo de obras comentadas -->
+    <section id="section-catalogo" class="app-section" aria-labelledby="heading-catalogo" hidden>
+      <div class="section-head">
+        <h2 id="heading-catalogo">Catálogo de obras comentadas</h2>
+        <p>Obras del repertorio oficial PAU de la Región de Murcia y obras emblemáticas complementarias con ficha técnica, zoom de alta resolución y comentario estructurado.</p>
+      </div>
+
+      <div class="filter-bar" role="search" aria-label="Filtros del catálogo de obras">
+        <div class="filter-field filter-search">
+          <label for="catalog-search">Buscar obra, autor o tema</label>
+          <input type="search" id="catalog-search" placeholder="Ejemplo: Partenón, Velázquez, Salzillo, cúpula..." autocomplete="off" />
+        </div>
+        <div class="filter-field">
+          <label for="catalog-period">Periodo</label>
+          <select id="catalog-period"></select>
+        </div>
+        <div class="filter-field">
+          <label for="catalog-discipline">Disciplina</label>
+          <select id="catalog-discipline">
+            <option value="all">Todas las disciplinas</option>
+            <option value="Arquitectura">Arquitectura</option>
+            <option value="Escultura">Escultura</option>
+            <option value="Pintura">Pintura</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="catalog-category">Categoría</label>
+          <select id="catalog-category">
+            <option value="all">Todas las categorías</option>
+            <option value="Obra PAU">Obra PAU</option>
+            <option value="Obra emblemática">Obra emblemática</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="catalog-author">Autor</label>
+          <select id="catalog-author"></select>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <span id="catalog-count" class="results-count"></span>
+        <button type="button" id="catalog-reset" class="text-action">Restablecer filtros</button>
+      </div>
+
+      <div id="catalog-grid" class="catalog-grid"></div>
+    </section>
+
+    <!-- SECCIÓN 3: Comparador visual de obras y estilos -->
+    <section id="section-comparador" class="app-section" aria-labelledby="heading-comparador" hidden>
+      <div class="section-head">
+        <h2 id="heading-comparador">Comparador visual de obras y estilos</h2>
+        <p>Selecciona cualquiera de las 8 comparativas oficiales del Bloque III de la PAU (2 puntos) o empareja libremente dos obras del catálogo.</p>
+      </div>
+
+      <div class="comparator-presets">
+        <label for="official-comp-select">Comparativas oficiales PAU Región de Murcia</label>
+        <div class="preset-row">
+          <select id="official-comp-select"></select>
+          <button type="button" id="load-official-comp" class="btn-primary">Cargar comparativa oficial</button>
+        </div>
+      </div>
+
+      <div class="comparator-selectors">
+        <div class="filter-field">
+          <label for="compare-left">Obra A (izquierda)</label>
+          <select id="compare-left"></select>
+        </div>
+        <div class="filter-field">
+          <label for="compare-right">Obra B (derecha)</label>
+          <select id="compare-right"></select>
+        </div>
+      </div>
+
+      <div id="comparator-stage" class="comparator-stage"></div>
+    </section>
+
+    <!-- SECCIÓN 4: Glosario técnico ilustrado -->
+    <section id="section-glosario" class="app-section" aria-labelledby="heading-glosario" hidden>
+      <div class="section-head">
+        <h2 id="heading-glosario">Glosario técnico ilustrado</h2>
+        <p>Vocabulario artístico oficial exigido en el Bloque IV de la PAU (Región de Murcia) con definiciones precisas, ejemplos del canon y esquemas vectoriales.</p>
+      </div>
+
+      <div class="filter-bar glossary-filters">
+        <div class="filter-field filter-search">
+          <label for="glossary-search">Buscar término o definición</label>
+          <input type="search" id="glossary-search" placeholder="Ejemplo: alfiz, pechina, contraposto, tenebrismo..." autocomplete="off" />
+        </div>
+        <div class="filter-field">
+          <label for="glossary-discipline">Disciplina</label>
+          <select id="glossary-discipline">
+            <option value="all">Todas las disciplinas</option>
+            <option value="Arquitectura">Arquitectura</option>
+            <option value="Escultura">Escultura</option>
+            <option value="Pintura">Pintura</option>
+            <option value="Estilos y teoría">Estilos y teoría</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <span id="glossary-count" class="results-count"></span>
+      </div>
+
+      <div id="glossary-grid" class="glossary-grid"></div>
+    </section>
+
+    <!-- SECCIÓN 5: Módulo variado de tests y entrenamiento PAU -->
+    <section id="section-tests" class="app-section" aria-labelledby="heading-tests" hidden>
+      <div class="section-head">
+        <h2 id="heading-tests">Tests y entrenamiento PAU</h2>
+        <p>Cuatro modalidades interactivas alineadas con los bloques de evaluación de la Región de Murcia, con puntuación, registro de fallos y retroalimentación razonada.</p>
+      </div>
+
+      <div class="segmented-control test-mode-tabs" id="test-mode-tabs" role="tablist" aria-label="Modalidades de entrenamiento PAU">
+        <button type="button" class="seg-btn is-active" data-mode="visual" role="tab" aria-selected="true">Identificación visual rápida</button>
+        <button type="button" class="seg-btn" data-mode="quiz" role="tab" aria-selected="false">Test por estilo o global</button>
+        <button type="button" class="seg-btn" data-mode="vocab" role="tab" aria-selected="false">Test de vocabulario</button>
+        <button type="button" class="seg-btn" data-mode="commentary" role="tab" aria-selected="false">Entrenador de comentario PAU</button>
+      </div>
+
+      <div class="score-strip" aria-live="polite">
+        <div><span>Aciertos</span><strong id="score-hits">0</strong></div>
+        <div><span>Errores</span><strong id="score-misses">0</strong></div>
+        <div><span>Precisión</span><strong id="score-rate">0 %</strong></div>
+        <button type="button" id="reset-stats" class="text-action">Reiniciar marcador</button>
+      </div>
+
+      <div id="test-workspace" class="test-workspace"></div>
+
+      <div id="mistakes-panel" class="mistakes-panel" hidden>
+        <div class="mistakes-head">
+          <h3>Registro de fallos para repaso</h3>
+          <button type="button" id="clear-mistakes" class="text-action">Limpiar registro</button>
+        </div>
+        <ol id="mistakes-list" class="mistakes-list"></ol>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de ficha detallada de obra -->
+  <div id="artwork-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-sheet">
+      <div class="modal-topbar">
+        <span id="modal-pau-ref" class="modal-ref"></span>
+        <div class="modal-actions">
+          <button type="button" id="modal-compare-btn" class="text-action">Comparar esta obra</button>
+          <button type="button" id="modal-close" class="btn-close" aria-label="Cerrar ficha">Cerrar</button>
+        </div>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Visor Lightbox con zoom de alta resolución -->
+  <div id="zoom-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Ampliación de obra en alta resolución" hidden>
+    <div class="lightbox-toolbar">
+      <span id="lightbox-caption" class="lightbox-caption"></span>
+      <div class="lightbox-controls">
+        <div class="segmented-control" role="group" aria-label="Nivel de ampliación">
+          <button type="button" class="seg-btn is-active" data-zoom="1">100 %</button>
+          <button type="button" class="seg-btn" data-zoom="1.6">160 %</button>
+          <button type="button" class="seg-btn" data-zoom="2.4">240 %</button>
+        </div>
+        <button type="button" id="lightbox-close" class="btn-close">Cerrar</button>
+      </div>
+    </div>
+    <div class="lightbox-canvas" id="lightbox-canvas">
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Archivo académico de Historia del arte · Currículo PAU Región de Murcia · Fuentes auditadas de Google Drive y Gemini Notebook.</p>
+      <p>Créditos fotográficos verificados en <code>datos/registro_visual.md</code> (Wikimedia Commons y archivos institucionales con licencia libre o dominio público).</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
