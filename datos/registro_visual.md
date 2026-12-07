@@ -1,74 +1,141 @@
-# Registro visual de obras y planos verificados
+# Registro visual y atribución de imágenes
 
-- **Total de recursos procesados:** 66
-- **Imágenes validadas (≥ 1000 px y licencia verificada):** 60
-- **Recursos pendientes de selección manual (derechos de autor vigentes o sin copia libre ≥ 1000 px):** 6
+- **Obras del catálogo con imagen verificada:** 66 / 66 (56 `Obra PAU` + 10 `Obra destacada`).
+- **Conceptos del glosario técnico con fotografía real:** 60 / 60 (sin dibujos SVG).
+- **Fuentes visuales:** dossieres oficiales PAU Región de Murcia en Google Drive (`Vocabulario.pptx` y fichas de obra) y API oficial de Wikimedia Commons.
 
-| ID | Obra / plano | Estado | Archivo local | Autor de la foto / obra | Fecha | Institución / procedencia | Licencia | Resolución original | Enlace de origen |
-| :--- | :--- | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
-| `altamira` | Cueva de Altamira (techo de los bisontes polícromos) | VALIDADA | `assets/obras/altamira.jpg` | Museo de Altamira y D. Rodríguez | 2010-11-15 18:55:23 | National Museum and Research Center of Altamira | CC BY-SA 3.0 | 1181x789 | [Fuente](https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg) |
-| `partenon` | Partenón de Atenas | VALIDADA | `assets/obras/partenon.jpg` | Jebulon | 2015-05-17 15:02:03 | Own work | CC0 | 4389x2995 | [Fuente](https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_Ath%C3%A8nes_Gr%C3%A8ce.jpg) |
-| `erecteion` | Erecteion y Tribuna de las Cariátides | VALIDADA | `assets/obras/erecteion.jpg` | Joseph-Philibert Girault de Prangey | 1842 | This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Da | CC0 | 1570x3788 | [Fuente](https://commons.wikimedia.org/wiki/File:Caryatid,_Erechtheion,_Athens-_MET_2016.94.jpg) |
-| `doriforo` | Doríforo | VALIDADA | `assets/obras/doriforo.jpg` | Paolo Villa | 2024-10-02 16:12:25 | Own work | CC BY 4.0 | 3264x4928 | [Fuente](https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232522-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg) |
-| `laocoonte` | Laocoonte y sus hijos | VALIDADA | `assets/obras/laocoonte.jpg` | Ank Kumar | 2015-05-26 14:25:06 | Own work | CC BY-SA 4.0 | 6000x4000 | [Fuente](https://commons.wikimedia.org/wiki/File:The_Vatican_Museums_(_Ank_Kumar,_Infosys_Limited)_04.jpg) |
-| `teatro_cartagena` | Teatro romano de Cartagena | VALIDADA | `assets/obras/teatro_cartagena.jpg` | Nanosanchez | Taken in June 2008 | Own work | Public domain | 1200x900 | [Fuente](https://commons.wikimedia.org/wiki/File:Teatro_romano_cartagena.jpg) |
-| `coliseo` | Coliseo de Roma (Anfiteatro Flavio) | VALIDADA | `assets/obras/coliseo.jpg` | Ank Kumar | 2015-05-26 00:42:41 | Own work | CC BY-SA 4.0 | 6000x4000 | [Fuente](https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_01.jpg) |
-| `panteon` | Panteón de Agripa | VALIDADA | `assets/obras/panteon.jpg` | Rijksmuseum | ca. 1860 - ca. 1900 | http://hdl.handle.net/10934/RM0001.COLLECT.266741 | CC0 | 3928x3138 | [Fuente](https://commons.wikimedia.org/wiki/File:Exterieur_van_het_Pantheon_in_Rome_The_Pantheon_(titel_op_object),_RP-F-F01143-X.jpg) |
-| `acueducto_segovia` | Acueducto de Segovia | VALIDADA | `assets/obras/acueducto_segovia.jpg` | Jebulon | 2012-07-22 09:09:27 | Own work | CC0 | 3030x2016 | [Fuente](https://commons.wikimedia.org/wiki/File:Aqueduc_romain_S%C3%A9govie_d%C3%A9tail_Spain.jpg) |
-| `columna_trajano` | Columna de Trajano | VALIDADA | `assets/obras/columna_trajano.jpg` | Rijksmuseum | ca. 1890 - ca. 1910 | https://hdl.handle.net/10934/RM0001.COLLECT.263241 | CC0 | 4312x2246 | [Fuente](https://commons.wikimedia.org/wiki/File:Forum_van_Trajanus_te_Rome,_met_op_de_achtergrond_de_Santa_Maria_di_Loreto_Trajan%27s_Forum_and_column_(147_feet_high),(N.W.),_Rome,_Italy._(titel_op_object),_RP-F-F07329.jpg) |
-| `augusto_prima_porta` | Augusto de Prima Porta | VALIDADA | `assets/obras/augusto_prima_porta.jpg` | FollowTheMedia (original author: Till.niermann ) | 1993-12-17 | http://commons.wikimedia.org/wiki/Image:Statue-Augustus.jpg | CC BY-SA 3.0 | 1500x2250 | [Fuente](https://commons.wikimedia.org/wiki/File:Statue-Augustus_white_background.jpg) |
-| `santa_sofia` | Santa Sofía de Constantinopla | VALIDADA | `assets/obras/santa_sofia.jpg` | Harry Pot for Anefo ]] | 1959-10-29 | GaHetNa (Nationaal Archief NL) 910-7816 | CC0 | 3615x2457 | [Fuente](https://commons.wikimedia.org/wiki/File:HagiaSophia1959.jpg) |
-| `san_vital_ravena` | Basílica de San Vital de Rávena (mosaicos de Justiniano) | VALIDADA | `assets/obras/san_vital_ravena.jpg` | Yair-haklai | 2024-04-27 10:35:30 | Own work | CC BY-SA 4.0 | 1422x1694 | [Fuente](https://commons.wikimedia.org/wiki/File:Emperor_Justinian_I,_Bishop_of_Ravenna_Maximianus_and_their_retinues_Copy_of_a_mosaic_dating_from_547_San_Vitale_Ravenna_Deposit_of_the_metropolitan_museum_of_art,_NY.jpg) |
-| `santa_maria_naranco` | Santa María del Naranco | VALIDADA | `assets/obras/santa_maria_naranco.jpg` | Zarateman | 2012-03-04 | Own work | CC0 | 960x1280 | [Fuente](https://commons.wikimedia.org/wiki/File:Oviedo_-_Santa_Maria_del_Naranco_12.JPG) |
-| `mezquita_cordoba` | Mezquita de Córdoba (haram y planta) | VALIDADA | `assets/obras/mezquita_cordoba.jpg` | Toni Castillo Quero | 2010-03-21 18:39:24 | Flickr : [1] | CC BY-SA 2.0 | 4288x2848 | [Fuente](https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg) |
-| `mezquita_cordoba_planta` | Planta de la Mezquita de Córdoba | VALIDADA | `assets/obras/mezquita_cordoba_planta.jpg` | Mariano López Sánchez | 1868 | https://www.academiacolecciones.com/dibujos/inventario.php?id=MA-0163 | Public domain | 3000x2276 | [Fuente](https://commons.wikimedia.org/wiki/File:Planta_de_la_catedral-mezquita_de_C%C3%B3rdoba.jpg) |
-| `flautista_santa_clara` | La flautista de Santa Clara la Real | PENDIENTE | — | — | — | — | — | — | — |
-| `patio_leones` | Patio de los Leones de la Alhambra | VALIDADA | `assets/obras/patio_leones.jpg` | Jebulon | 2014-08-06 | Own work | CC0 | 4592x3056 | [Fuente](https://commons.wikimedia.org/wiki/File:Columns_arches_Patio_de_los_Leones,_Alhambra,_Granada,_Andalusia,_Spain.jpg) |
-| `san_clemente_tahull` | Iglesia y ábside de San Clemente de Tahüll | VALIDADA | `assets/obras/san_clemente_tahull.jpg` | Master of Taüll | circa 1123 | Own work , Espencat , 2 September 2008 | Public domain | 1704x2272 | [Fuente](https://commons.wikimedia.org/wiki/File:Pantocr%C3%A0tor_de_Ta%C3%BCll.jpg) |
-| `catedral_amiens` | Catedral de Nuestra Señora de Amiens | VALIDADA | `assets/obras/catedral_amiens.jpg` | Dguendel | 2017-09-01 | Own work | CC BY 4.0 | 2375x4432 | [Fuente](https://commons.wikimedia.org/wiki/File:Amiens,_cathedral_Notre-Dame,_the_west_facade.JPG) |
-| `puerta_sarmental` | Puerta del Sarmental de la Catedral de Burgos | VALIDADA | `assets/obras/puerta_sarmental.jpg` | Constantin Uhde | 1892 | Constantin Uhde, Baudenkmäler in Spanien und Portugal. Aufnahmen einer Reise 1988-1989 | Public domain | 3776x5660 | [Fuente](https://commons.wikimedia.org/wiki/File:040_Burgos_Die_Puerta_del_Sarmental_der_Kathedrale.jpg) |
-| `cupula_florencia` | Cúpula de Santa María de las Flores | VALIDADA | `assets/obras/cupula_florencia.jpg` | Jebulon | 2011-06-04 | Own work | CC0 | 2592x2568 | [Fuente](https://commons.wikimedia.org/wiki/File:Duomo_Brunelleschi_Florence_terrace_Uffizi.jpg) |
-| `tributo_moneda` | El tributo de la moneda | VALIDADA | `assets/obras/tributo_moneda.jpg` | Masaccio | 1425 | http://www.christusrex.org/www2/art/tributo.htm | Public domain | 2200x1015 | [Fuente](https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg) |
-| `david_donatello` | David de Donatello | VALIDADA | `assets/obras/david_donatello.jpg` | Rufus46 | 2014-08-26 | Own work | CC BY-SA 3.0 | 3269x5355 | [Fuente](https://commons.wikimedia.org/wiki/File:David,_Donatello,_ca._1440,_Bargello_Florenz-01.jpg) |
-| `nacimiento_venus` | El nacimiento de Venus | VALIDADA | `assets/obras/nacimiento_venus.jpg` | Sandro Botticelli | 1485 | This file was derived from: Sandro Botticelli - La nascita di Venere - Google Art Project.jpg | Public domain | 6000x3768 | [Fuente](https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_ProjectFXD.jpg) |
-| `ultima_cena` | La última cena | VALIDADA | `assets/obras/ultima_cena.jpg` | Leonardo da Vinci | from 1495 until 1498 | Unknown source Unknown source | Public domain | 5076x2645 | [Fuente](https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg) |
-| `david_miguel_angel` | David de Miguel Ángel | VALIDADA | `assets/obras/david_miguel_angel.jpg` | Valeria Esparza Arias | 2024-07-18 12:51:44 | Own work | CC0 | 3024x4032 | [Fuente](https://commons.wikimedia.org/wiki/File:El_David_de_Miguel_Angel.jpg) |
-| `escuela_atenas` | La escuela de Atenas | VALIDADA | `assets/obras/escuela_atenas.jpg` | Gary Todd from Xinzheng, China | Taken on 5 August 2019, 19:23 | "School of Athens" by Raphael, Raphael Rooms, Vatican Museum Complete indexed photo collection at WorldHistoryPics.com. | Public domain | 6000x4000 | [Fuente](https://commons.wikimedia.org/wiki/File:%22School_of_Athens%22_by_Raphael,_Raphael_Rooms,_Vatican_Museum_(48466167851).jpg) |
-| `juicio_final` | El Juicio Final | VALIDADA | `assets/obras/juicio_final.jpg` | Michelangelo | between 1536 and 1541 | See below. | Public domain | 3991x4395 | [Fuente](https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg) |
-| `isabel_valois_anguissola` | Retrato de Isabel de Valois sosteniendo una miniatura de Felipe II | VALIDADA | `assets/obras/isabel_valois_anguissola.jpg` | Sofonisba Anguissola | between 1561 and 1565 | Museo Del Prado | Public domain | 1139x1920 | [Fuente](https://commons.wikimedia.org/wiki/File:Elizabeth.of.Valois.JPG) |
-| `plaza_san_pedro` | Plaza y columnata de San Pedro del Vaticano | VALIDADA | `assets/obras/plaza_san_pedro.jpg` | Diliff | Taken on 29 April 2007 | Own work | CC BY-SA 3.0 | 4200x2359 | [Fuente](https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg) |
-| `san_carlo_quattro_fontane` | San Carlo alle Quattro Fontane | VALIDADA | `assets/obras/san_carlo_quattro_fontane.jpg` | Jastrow | 2006 | Own work | Public domain | 2320x1625 | [Fuente](https://commons.wikimedia.org/wiki/File:Dome_San_Carlo_alle_Quattro_Fontane_2006.jpg) |
-| `david_bernini` | David de Bernini | VALIDADA | `assets/obras/david_bernini.jpg` | Jk1677 | 2015-02-22 06:58:04 | Own work | CC0 | 4498x3213 | [Fuente](https://commons.wikimedia.org/wiki/File:David_by_Bernini,_1623-1624,_Villa_Borghese,_Rome.jpg) |
-| `extasis_santa_teresa` | El éxtasis de Santa Teresa | VALIDADA | `assets/obras/extasis_santa_teresa.jpg` | Vassil | 2017-04-15 08:41:29 | Own work | CC0 | 3000x2000 | [Fuente](https://commons.wikimedia.org/wiki/File:Ecstasy_of_St_Theresa_by_Bernini_Santa_Maria_della_Vittoria_15042017_01.jpg) |
-| `vocacion_san_mateo` | La vocación de San Mateo | VALIDADA | `assets/obras/vocacion_san_mateo.jpg` | Caravaggio | 1599-1600 | SUNY College at Oneonta, NY | Public domain | 1283x1200 | [Fuente](https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg) |
-| `triunfo_baco_ariadna` | El triunfo de Baco y Ariadna | VALIDADA | `assets/obras/triunfo_baco_ariadna.jpg` | Annibale Carracci | between 1597 and 1608 | Web Gallery of Art : Image Info about artwork | Public domain | 1213x1000 | [Fuente](https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Triumph_of_Bacchus_and_Ariadne_-_WGA04457.jpg) |
-| `autorretrato_gentileschi` | Autorretrato como alegoría de la pintura | VALIDADA | `assets/obras/autorretrato_gentileschi.jpg` | Artemisia Gentileschi | between 1638 and 1639 | Google Cultural Institute | Public domain | 3767x5088 | [Fuente](https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg) |
-| `ronda_noche` | La ronda de noche | VALIDADA | `assets/obras/ronda_noche.jpg` | Rembrandt | 1642 | Scan from Rijksmuseum Amsterdam | Public domain | 3344x2796 | [Fuente](https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg) |
-| `las_meninas` | Las Meninas | VALIDADA | `assets/obras/las_meninas.jpg` | Diego Velázquez | between 1656 and 1657 | This file was derived from: Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg | Public domain | 4344x5000 | [Fuente](https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_EarthFXD.jpg) |
-| `las_hilanderas` | Las hilanderas (La fábula de Aracne) | VALIDADA | `assets/obras/las_hilanderas.jpg` | Diego Velázquez | circa 1656 | [2] | Public domain | 2911x2008 | [Fuente](https://commons.wikimedia.org/wiki/File:Velazquez-las_hilanderas.jpg) |
-| `imafronte_murcia` | Imafronte de la Catedral de Murcia | VALIDADA | `assets/obras/imafronte_murcia.jpg` | Galopax | 2017-09-17 10:39:42 | Wikimedia Commons | CC BY-SA 4.0 | 6432x3216 | [Fuente](https://commons.wikimedia.org/wiki/File:Catedral_de_Murcia_-_Plaza_del_Cardenal_Belluga.jpg) |
-| `oracion_huerto_salzillo` | La oración en el huerto (Francisco Salzillo) | VALIDADA | `assets/obras/oracion_huerto_salzillo.jpg` | Nanosanchez | 2023-12-22 19:56:18 | Own work | CC0 | 2880x2182 | [Fuente](https://commons.wikimedia.org/wiki/File:La_oraci%C3%B3n_en_el_huerto_20231222_02.jpg) |
-| `juramento_horacios` | El juramento de los Horacios | VALIDADA | `assets/obras/juramento_horacios.jpg` | Unknown author Unknown author | 2017-03-23 06:37:17 | https://www.khanacademy.org/humanities/ap-art-history/later-europe-and-americas/enlightenment-revolution/a/david-oath-of | Public domain | 3600x2844 | [Fuente](https://commons.wikimedia.org/wiki/File:%22Oath_of_the_Horatii%22_by_Jacques-Louis_David.jpg) |
-| `familia_carlos_iv` | La familia de Carlos IV | VALIDADA | `assets/obras/familia_carlos_iv.jpg` | Francisco Goya | 1800-1801 | Museo Nacional del Prado | Public domain | 3051x2490 | [Fuente](https://commons.wikimedia.org/wiki/File:La_familia_de_Carlos_IV,_Francisco_de_Goya.jpg) |
-| `fusilamientos_3_mayo` | El tres de mayo de 1808 en Madrid | VALIDADA | `assets/obras/fusilamientos_3_mayo.jpg` | El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg : Francisco de Goya derivative work: Papa Lima Whi | 2012-03-21 14:01 | This file was derived from: El Tres de Mayo, by Francisco de Goya, from Prado in Google Earth.jpg | Public domain | 29294x22626 | [Fuente](https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg) |
-| `caminante_mar_nubes` | El caminante sobre el mar de nubes | VALIDADA | `assets/obras/caminante_mar_nubes.jpg` | Caspar David Friedrich | 1817 | Web Gallery of Art | Public domain | 1100x1399 | [Fuente](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_Wanderer_%C3%BCber_dem_Nebelmeer.jpg) |
-| `taller_pintor` | El taller del pintor | VALIDADA | `assets/obras/taller_pintor.jpg` | Gustave Courbet | between 1854 and 1855 | Unknown source Unknown source | Public domain | 16951x9989 | [Fuente](https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg) |
-| `impresion_sol_naciente` | Impresión, sol naciente | VALIDADA | `assets/obras/impresion_sol_naciente.jpg` | Claude Monet | 1872 | wartburg.edu | Public domain | 1600x1245 | [Fuente](https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg) |
-| `nino_gato_cassatt` | Niño jugando con gato (Mary Cassatt) | VALIDADA | `assets/obras/nino_gato_cassatt.jpg` | Cassatt, Mary, 1844-1926, artist | 1887 | Library of Congress Catalog: https://lccn.loc.gov/2002706085 Image download: https://cdn.loc.gov/service/pnp/cph/3b20000 | Public domain | 963x1536 | [Fuente](https://commons.wikimedia.org/wiki/File:Ellen_holding_a_cat,_looking_left_LCCN2002706085.jpg) |
-| `manzanas_naranjas_cezanne` | Bodegón: manzanas y naranjas | VALIDADA | `assets/obras/manzanas_naranjas_cezanne.jpg` | Paul Cézanne | circa 1899 | 58029-Paris | Public domain | 6016x4016 | [Fuente](https://commons.wikimedia.org/wiki/File:Pommes_et_oranges,_par_Paul_C%C3%A9zanne,_Mus%C3%A9e_d%27Orsay,_Paris_(36322958725).jpg) |
-| `noche_estrellada` | La noche estrellada | VALIDADA | `assets/obras/noche_estrellada.jpg` | Vincent van Gogh | 1889 | Google Arts & Culture — bgEuwDxel93-Pg | Public domain | 29696x29696 | [Fuente](https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project-x0-y0.jpg) |
-| `el_grito` | El grito | VALIDADA | `assets/obras/el_grito.jpg` | Edvard Munch | 1893 | National Museum of Art, Architecture and Design | Public domain | 3223x4000 | [Fuente](https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg) |
-| `torre_eiffel` | Torre Eiffel | VALIDADA | `assets/obras/torre_eiffel.jpg` | Neurdein | 1889 | This image is available from the United States Library of Congress 's Prints and Photographs division under the digital | Public domain | 1518x1082 | [Fuente](https://commons.wikimedia.org/wiki/File:Eiffel_tower_at_Exposition_Universelle,_Paris,_1889.jpg) |
-| `joven_mandolina` | La joven de la mandolina (Fanny Tellier) | PENDIENTE | — | — | — | — | — | — | — |
-| `mesa_musico_gris` | La mesa del músico (Naturaleza muerta con guitarra) | VALIDADA | `assets/obras/mesa_musico_gris.jpg` | Juan Gris | 1913 | Art Institute of Chicago | Public domain | 1471x2250 | [Fuente](https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Abstraction_(Guitar_and_Glass)_(1913).jpg) |
-| `la_fuente_duchamp` | La fuente (Fountain) | VALIDADA | `assets/obras/la_fuente_duchamp.jpg` | Man Ray / Marcel Duchamp | 1917 | This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Da | CC0 | 2826x3910 | [Fuente](https://commons.wikimedia.org/wiki/File:The_blind_man_MET_b1120124_004.jpg) |
-| `pabellon_barcelona` | Pabellón Alemán de Barcelona | VALIDADA | `assets/obras/pabellon_barcelona.jpg` | marfis75 | 2022-05-30 | https://www.flickr.com/photos/45409431@N00/2942905160 | CC BY-SA 2.0 | 4272x2848 | [Fuente](https://commons.wikimedia.org/wiki/File:%22Pavell%C3%B3_Mies_van_der_Rohe%22.jpg) |
-| `casa_cascada` | Casa de la Cascada (Fallingwater) | VALIDADA | `assets/obras/casa_cascada.jpg` | Daderot | 2013-05-17 11:45:48 | Own work | CC0 | 3648x5472 | [Fuente](https://commons.wikimedia.org/wiki/File:Fallingwater_-_DSC05639.JPG) |
-| `guernica` | Guernica | VALIDADA | `assets/obras/guernica.jpg` | jericl cat | 2025-01-22 13:18:26 | https://www.flickr.com/photos/79761301@N00/54335210840/ | CC0 | 4032x3024 | [Fuente](https://commons.wikimedia.org/wiki/File:Guernica_en_el_Museo_Nacional_Reina_Sofia.jpg) |
-| `dos_fridas` | Las dos Fridas | PENDIENTE | — | — | — | — | — | — | — |
-| `composicion_1_pollock` | Composición 1 (Number 1A / Acción pictórica) | PENDIENTE | — | — | — | — | — | — | — |
-| `marilyn_warhol` | Retrato de Marilyn (Marilyn Diptych) | PENDIENTE | — | — | — | — | — | — | — |
-| `spiral_jetty` | Spiral Jetty | VALIDADA | `assets/obras/spiral_jetty.jpg` | Jacob Rak | 2016-08-18 | Own work | Public domain | 5184x2648 | [Fuente](https://commons.wikimedia.org/wiki/File:The_Spiral_Jetty.jpg) |
-| `the_crossing_viola` | The Crossing (Bill Viola) | PENDIENTE | — | — | — | — | — | — | — |
-| `high_line` | High Line de Nueva York | VALIDADA | `assets/obras/high_line.jpg` | Beyond My Ken | Taken on 5 July 2010 | Own work | CC BY-SA 4.0 | 1860x1385 | [Fuente](https://commons.wikimedia.org/wiki/File:High_Line_20th_Street_looking_downtown.jpg) |
-| `artista_presente` | La artista está presente (Marina Abramović) | VALIDADA | `assets/obras/artista_presente.jpg` | Antonio Zugaldia from Washington, D.C., United States | 2010-05-09 15:46 | Marina Abramović at MoMA | CC BY 2.0 | 3264x2448 | [Fuente](https://commons.wikimedia.org/wiki/File:Marina_Abramovi%C4%87_at_MoMA_(4616781233).jpg) |
+## 1. Catálogo de obras comentadas (66/66)
+
+| ID | Obra | Archivo local | Resolución | Procedencia / crédito | Enlace |
+|---|---|---|---|---|---|
+| `altamira` | altamira | `assets/obras/altamira.jpg` | 1181x789 |  | https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg |
+| `partenon` | partenon | `assets/obras/partenon.jpg` | 1800x1228 |  | https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_Ath%C3%A8nes_Gr%C3%A8ce.jpg |
+| `erecteion` | erecteion | `assets/obras/erecteion.jpg` | 1800x1198 | Wikimedia Commons (CC0) | https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg |
+| `doriforo` | doriforo | `assets/obras/doriforo.jpg` | 1192x1800 |  | https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232522-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg |
+| `laocoonte` | laocoonte | `assets/obras/laocoonte.jpg` | 1800x1200 |  | https://commons.wikimedia.org/wiki/File:The_Vatican_Museums_(_Ank_Kumar,_Infosys_Limited)_04.jpg |
+| `teatro_cartagena` | teatro_cartagena | `assets/obras/teatro_cartagena.jpg` | 1800x536 | Wikimedia Commons (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Teatro_Romano_Cartagena_vista_panor%C3%A1mica.jpg |
+| `coliseo` | coliseo | `assets/obras/coliseo.jpg` | 1800x1200 |  | https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_01.jpg |
+| `panteon` | panteon | `assets/obras/panteon.jpg` | 1800x1111 | Wikimedia Commons (CC BY-SA 2.5) | https://commons.wikimedia.org/wiki/File:Rome_Pantheon_front.jpg |
+| `acueducto_segovia` | acueducto_segovia | `assets/obras/acueducto_segovia.jpg` | 1800x1197 |  | https://commons.wikimedia.org/wiki/File:Aqueduc_romain_S%C3%A9govie_d%C3%A9tail_Spain.jpg |
+| `columna_trajano` | columna_trajano | `assets/obras/columna_trajano.jpg` | 1161x1800 | Wikimedia Commons (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Colonna_Traiana_-_Roma.jpg |
+| `augusto_prima_porta` | augusto_prima_porta | `assets/obras/augusto_prima_porta.jpg` | 1200x1800 |  | https://commons.wikimedia.org/wiki/File:Statue-Augustus_white_background.jpg |
+| `santa_sofia` | santa_sofia | `assets/obras/santa_sofia.jpg` | 1800x1201 | Wikimedia Commons (CC BY-SA 3.0) | https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg |
+| `san_vital_ravena` | san_vital_ravena | `assets/obras/san_vital_ravena.jpg` | 1422x1694 |  | https://commons.wikimedia.org/wiki/File:Emperor_Justinian_I,_Bishop_of_Ravenna_Maximianus_and_their_retinues_Copy_of_a_mosaic_dating_from_547_San_Vitale_Ravenna_Deposit_of_the_metropolitan_museum_of_art,_NY.jpg |
+| `santa_maria_naranco` | santa_maria_naranco | `assets/obras/santa_maria_naranco.jpg` | 1800x678 | Wikimedia Commons (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_del_Naranco,_Oviedo.jpg |
+| `mezquita_cordoba` | mezquita_cordoba | `assets/obras/mezquita_cordoba.jpg` | 1800x1195 |  | https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg |
+| `mezquita_cordoba_planta` | mezquita_cordoba_planta | `assets/obras/mezquita_cordoba_planta.jpg` | 1800x1366 |  | https://commons.wikimedia.org/wiki/File:Planta_de_la_catedral-mezquita_de_C%C3%B3rdoba.jpg |
+| `flautista_santa_clara` | flautista_santa_clara | `assets/obras/flautista_santa_clara.jpg` | 407x512 | Museo de Santa Clara (Murcia) · Dossier oficial PAU Región de Murcia | Dossier oficial PAU (Google Drive) |
+| `patio_leones` | patio_leones | `assets/obras/patio_leones.jpg` | 1800x1198 |  | https://commons.wikimedia.org/wiki/File:Columns_arches_Patio_de_los_Leones,_Alhambra,_Granada,_Andalusia,_Spain.jpg |
+| `san_clemente_tahull` | san_clemente_tahull | `assets/obras/san_clemente_tahull.jpg` | 1350x1800 |  | https://commons.wikimedia.org/wiki/File:Pantocr%C3%A0tor_de_Ta%C3%BCll.jpg |
+| `catedral_amiens` | catedral_amiens | `assets/obras/catedral_amiens.jpg` | 965x1800 |  | https://commons.wikimedia.org/wiki/File:Amiens,_cathedral_Notre-Dame,_the_west_facade.JPG |
+| `puerta_sarmental` | puerta_sarmental | `assets/obras/puerta_sarmental.jpg` | 1800x1800 | Wikimedia Commons (CC BY 3.0) | https://commons.wikimedia.org/wiki/File:Puerta_del_Sarmental._Catedral_de_Burgos.jpg |
+| `cupula_florencia` | cupula_florencia | `assets/obras/cupula_florencia.jpg` | 1016x1800 | Wikimedia Commons (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Firenze_-_Cattedrale_di_Santa_Maria_del_Fiore_-_2023-09-26_13-17-23_002.jpg |
+| `tributo_moneda` | tributo_moneda | `assets/obras/tributo_moneda.jpg` | 1800x830 |  | https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg |
+| `david_donatello` | david_donatello | `assets/obras/david_donatello.jpg` | 1099x1800 |  | https://commons.wikimedia.org/wiki/File:David,_Donatello,_ca._1440,_Bargello_Florenz-01.jpg |
+| `nacimiento_venus` | nacimiento_venus | `assets/obras/nacimiento_venus.jpg` | 1800x1131 |  | https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_ProjectFXD.jpg |
+| `ultima_cena` | ultima_cena | `assets/obras/ultima_cena.jpg` | 1800x938 |  | https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg |
+| `david_miguel_angel` | david_miguel_angel | `assets/obras/david_miguel_angel.jpg` | 1350x1800 |  | https://commons.wikimedia.org/wiki/File:El_David_de_Miguel_Angel.jpg |
+| `escuela_atenas` | escuela_atenas | `assets/obras/escuela_atenas.jpg` | 1800x1396 | Rafael Sanzio · Museos Vaticanos · Wikimedia Commons (Dominio público) | https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg |
+| `juicio_final` | juicio_final | `assets/obras/juicio_final.jpg` | 1635x1800 |  | https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg |
+| `isabel_valois_anguissola` | isabel_valois_anguissola | `assets/obras/isabel_valois_anguissola.jpg` | 1068x1800 |  | https://commons.wikimedia.org/wiki/File:Elizabeth.of.Valois.JPG |
+| `plaza_san_pedro` | plaza_san_pedro | `assets/obras/plaza_san_pedro.jpg` | 1800x1011 |  | https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg |
+| `san_carlo_quattro_fontane` | san_carlo_quattro_fontane | `assets/obras/san_carlo_quattro_fontane.jpg` | 1800x1261 |  | https://commons.wikimedia.org/wiki/File:Dome_San_Carlo_alle_Quattro_Fontane_2006.jpg |
+| `david_bernini` | david_bernini | `assets/obras/david_bernini.jpg` | 1800x1285 |  | https://commons.wikimedia.org/wiki/File:David_by_Bernini,_1623-1624,_Villa_Borghese,_Rome.jpg |
+| `extasis_santa_teresa` | extasis_santa_teresa | `assets/obras/extasis_santa_teresa.jpg` | 1136x1800 | Wikimedia Commons (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Ecstasy_of_Saint_Teresa_September_2015-2a.jpg |
+| `vocacion_san_mateo` | vocacion_san_mateo | `assets/obras/vocacion_san_mateo.jpg` | 1283x1200 |  | https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg |
+| `triunfo_baco_ariadna` | triunfo_baco_ariadna | `assets/obras/triunfo_baco_ariadna.jpg` | 1213x1000 |  | https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Triumph_of_Bacchus_and_Ariadne_-_WGA04457.jpg |
+| `autorretrato_gentileschi` | autorretrato_gentileschi | `assets/obras/autorretrato_gentileschi.jpg` | 1333x1800 |  | https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg |
+| `ronda_noche` | ronda_noche | `assets/obras/ronda_noche.jpg` | 1800x1505 |  | https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg |
+| `las_meninas` | las_meninas | `assets/obras/las_meninas.jpg` | 1564x1800 |  | https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_EarthFXD.jpg |
+| `las_hilanderas` | las_hilanderas | `assets/obras/las_hilanderas.jpg` | 1800x1242 |  | https://commons.wikimedia.org/wiki/File:Velazquez-las_hilanderas.jpg |
+| `imafronte_murcia` | imafronte_murcia | `assets/obras/imafronte_murcia.jpg` | 1800x900 |  | https://commons.wikimedia.org/wiki/File:Catedral_de_Murcia_-_Plaza_del_Cardenal_Belluga.jpg |
+| `oracion_huerto_salzillo` | oracion_huerto_salzillo | `assets/obras/oracion_huerto_salzillo.jpg` | 1800x1364 |  | https://commons.wikimedia.org/wiki/File:La_oraci%C3%B3n_en_el_huerto_20231222_02.jpg |
+| `juramento_horacios` | juramento_horacios | `assets/obras/juramento_horacios.jpg` | 1800x1422 |  | https://commons.wikimedia.org/wiki/File:%22Oath_of_the_Horatii%22_by_Jacques-Louis_David.jpg |
+| `familia_carlos_iv` | familia_carlos_iv | `assets/obras/familia_carlos_iv.jpg` | 1800x1469 |  | https://commons.wikimedia.org/wiki/File:La_familia_de_Carlos_IV,_Francisco_de_Goya.jpg |
+| `fusilamientos_3_mayo` | fusilamientos_3_mayo | `assets/obras/fusilamientos_3_mayo.jpg` | 1800x1390 |  | https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg |
+| `caminante_mar_nubes` | caminante_mar_nubes | `assets/obras/caminante_mar_nubes.jpg` | 1100x1399 |  | https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_Wanderer_%C3%BCber_dem_Nebelmeer.jpg |
+| `taller_pintor` | taller_pintor | `assets/obras/taller_pintor.jpg` | 1800x1060 |  | https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg |
+| `impresion_sol_naciente` | impresion_sol_naciente | `assets/obras/impresion_sol_naciente.jpg` | 1600x1245 |  | https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg |
+| `nino_gato_cassatt` | nino_gato_cassatt | `assets/obras/nino_gato_cassatt.jpg` | 1588x1262 | Colección PAU Región de Murcia · Dossier oficial Mary Cassatt | https://commons.wikimedia.org/wiki/File:Ellen_holding_a_cat,_looking_left_LCCN2002706085.jpg |
+| `manzanas_naranjas_cezanne` | manzanas_naranjas_cezanne | `assets/obras/manzanas_naranjas_cezanne.jpg` | 1800x1202 |  | https://commons.wikimedia.org/wiki/File:Pommes_et_oranges,_par_Paul_C%C3%A9zanne,_Mus%C3%A9e_d%27Orsay,_Paris_(36322958725).jpg |
+| `noche_estrellada` | noche_estrellada | `assets/obras/noche_estrellada.jpg` | 1800x1437 | Vincent van Gogh · MoMA · Wikimedia Commons (Dominio público) | https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg |
+| `el_grito` | el_grito | `assets/obras/el_grito.jpg` | 1450x1800 |  | https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg |
+| `torre_eiffel` | torre_eiffel | `assets/obras/torre_eiffel.jpg` | 972x1800 | Wikimedia Commons (Dominio público) | https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg |
+| `joven_mandolina` | joven_mandolina | `assets/obras/joven_mandolina.jpg` | 357x484 | Museum of Modern Art (MoMA) · Dossier oficial PAU Región de Murcia | Dossier oficial PAU (Google Drive) |
+| `mesa_musico_gris` | mesa_musico_gris | `assets/obras/mesa_musico_gris.jpg` | 1177x1800 |  | https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Abstraction_(Guitar_and_Glass)_(1913).jpg |
+| `la_fuente_duchamp` | la_fuente_duchamp | `assets/obras/la_fuente_duchamp.jpg` | 1301x1800 |  | https://commons.wikimedia.org/wiki/File:The_blind_man_MET_b1120124_004.jpg |
+| `pabellon_barcelona` | pabellon_barcelona | `assets/obras/pabellon_barcelona.jpg` | 1800x1200 |  | https://commons.wikimedia.org/wiki/File:%22Pavell%C3%B3_Mies_van_der_Rohe%22.jpg |
+| `casa_cascada` | casa_cascada | `assets/obras/casa_cascada.jpg` | 1200x1800 |  | https://commons.wikimedia.org/wiki/File:Fallingwater_-_DSC05639.JPG |
+| `guernica` | guernica | `assets/obras/guernica.jpg` | 2048x927 | Museo Nacional Centro de Arte Reina Sofía · Dossier oficial PAU Región de Murcia | https://commons.wikimedia.org/wiki/File:Guernica_en_el_Museo_Nacional_Reina_Sofia.jpg |
+| `dos_fridas` | dos_fridas | `assets/obras/dos_fridas.jpg` | 1500x1512 | Museo de Arte Moderno (Ciudad de México) · Dossier oficial PAU Región de Murcia | Dossier oficial PAU (Google Drive) |
+| `composicion_1_pollock` | composicion_1_pollock | `assets/obras/composicion_1_pollock.jpg` | 1473x730 | Museum of Modern Art (MoMA) · Dossier oficial PAU Región de Murcia | Dossier oficial PAU (Google Drive) |
+| `marilyn_warhol` | marilyn_warhol | `assets/obras/marilyn_warhol.jpg` | 448x448 | Colección Andy Warhol · Dossier oficial PAU Región de Murcia | Dossier oficial PAU (Google Drive) |
+| `spiral_jetty` | spiral_jetty | `assets/obras/spiral_jetty.jpg` | 1800x920 |  | https://commons.wikimedia.org/wiki/File:The_Spiral_Jetty.jpg |
+| `the_crossing_viola` | the_crossing_viola | `assets/obras/the_crossing_viola.jpg` | 1396x1000 | Solomon R. Guggenheim Museum · Dossier oficial PAU Región de Murcia | Dossier oficial PAU (Google Drive) |
+| `high_line` | high_line | `assets/obras/high_line.jpg` | 1800x1340 |  | https://commons.wikimedia.org/wiki/File:High_Line_20th_Street_looking_downtown.jpg |
+| `artista_presente` | artista_presente | `assets/obras/artista_presente.jpg` | 1800x1350 |  | https://commons.wikimedia.org/wiki/File:Marina_Abramovi%C4%87_at_MoMA_(4616781233).jpg |
+
+## 2. Glosario técnico ilustrado (60/60)
+
+| Término PAU | Archivo local | Descripción visual |
+|---|---|---|
+| Ábside | `assets/glosario/abside.jpg` | Ábsides románicos de San Clemente de Tahüll |
+| Alfiz | `assets/glosario/alfiz.jpg` | Alfiz enmarcando el arco de herradura en la Mezquita de Córdoba |
+| Almohadillado | `assets/glosario/almohadillado.jpg` | Paramento almohadillado del Palacio Medici-Riccardi (Florencia) |
+| Arco apuntado (u ojival) | `assets/glosario/arco_apuntado.jpg` | Arcos apuntados góticos en el interior catedralicio |
+| Arco de herradura | `assets/obras/mezquita_cordoba.jpg` | Arcos de herradura en la Mezquita de Córdoba |
+| Arco de medio punto | `assets/obras/acueducto_segovia.jpg` | Arcos de medio punto en el Acueducto de Segovia |
+| Arco peraltado | `assets/obras/patio_leones.jpg` | Arcos peraltados sobre columnas en el Patio de los Leones (Alhambra) |
+| Arquitrabe (o dintel) | `assets/obras/partenon.jpg` | Arquitrabe horizontal apoyado sobre columnas dóricas en el Partenón |
+| Arquivolta | `assets/obras/puerta_sarmental.jpg` | Arquivoltas abocinadas concéntricas de la Puerta del Sarmental (Burgos) |
+| Baldaquino | `assets/glosario/baldaquino.jpg` | Baldaquino de San Pedro del Vaticano (Gian Lorenzo Bernini) |
+| Bóveda de cañón | `assets/glosario/boveda_canon.jpg` | Bóveda de cañón continua en arquitectura románica |
+| Bóveda de crucería | `assets/glosario/boveda_cruceria.jpg` | Bóveda de crucería gótica con nervios diagonales y clave |
+| Cariátide | `assets/glosario/cariatide.jpg` | Tribuna de las Cariátides en el Erecteion (Acrópolis de Atenas) |
+| Cimborrio | `assets/glosario/cimborrio.jpg` | Cimborrio calado sobre el crucero de la Catedral de Burgos |
+| Claustro | `assets/glosario/claustro.jpg` | Claustro románico del Monasterio de Santo Domingo de Silos |
+| Columna adosada | `assets/glosario/columna_adosada.jpg` | Columnas corintias adosadas al muro en la Maison Carrée de Nîmes |
+| Columna salomónica | `assets/glosario/columna_salomonica.jpg` | Columnas salomónicas de fuste helicoidal en el Barroco |
+| Contrafuerte (o estribo) | `assets/glosario/contrafuerte.jpg` | Contrafuertes y arbotantes exteriores en Notre-Dame de París |
+| Crucero | `assets/glosario/crucero.jpg` | Intersección de nave central y transepto en el crucero |
+| Cúpula (tambor, casquete y linterna) | `assets/obras/cupula_florencia.jpg` | Cúpula de Santa María de las Flores (tambor, casquete y linterna) |
+| Entablamento | `assets/glosario/entablamento.jpg` | Entablamento dórico clásico (arquitrabe, friso con triglifos y metopas, cornisa) |
+| Frontón | `assets/obras/panteon.jpg` | Frontón triangular clásico sobre el pórtico del Panteón de Roma |
+| Gablete | `assets/obras/catedral_amiens.jpg` | Gabletes triangulares agudos coronando las portadas de la Catedral de Amiens |
+| Girola (o deambulatorio) | `assets/glosario/girola.jpg` | Girola o deambulatorio gótico de la Basílica de Saint-Denis |
+| Mocárabe | `assets/glosario/mocarabe.jpg` | Cúpula de mocárabes de la Sala de Dos Hermanas (Alhambra de Granada) |
+| Pechina | `assets/glosario/pechina.jpg` | Pechinas triangulares sosteniendo la cúpula de la Capilla Pazzi (Brunelleschi · Vocabulario PAU) |
+| Tímpano | `assets/glosario/timpano.jpg` | Tímpano esculpido sobre el dintel y bajo las arquivoltas |
+| Transepto | `assets/glosario/transepto.jpg` | Brazo transversal (transepto) en la arquitectura catedralicia |
+| Triforio | `assets/glosario/triforio.jpg` | Galería del triforio bajo los ventanales en la Catedral de Burgos (Vocabulario PAU) |
+| Bulto redondo (o escultura exenta) | `assets/obras/david_bernini.jpg` | Escultura de bulto redondo: David de Gian Lorenzo Bernini |
+| Canon | `assets/obras/doriforo.jpg` | Canon clásico de proporciones: Doríforo de Policleto |
+| Contraposto | `assets/obras/david_donatello.jpg` | Contraposto equilibrado: David de Donatello |
+| Encarnación | `assets/obras/oracion_huerto_salzillo.jpg` | Encarnación policromada sobre madera: La oración en el huerto de Salzillo |
+| Estofado | `assets/glosario/estofado.jpg` | Técnica del estofado dorado sobre madera policromada (Vocabulario PAU) |
+| Hieratismo | `assets/obras/san_clemente_tahull.jpg` | Hieratismo y frontalidad: Pantocrátor de San Clemente de Tahüll |
+| Bodegón (o naturaleza muerta) | `assets/obras/manzanas_naranjas_cezanne.jpg` | Bodegón: manzanas y naranjas de Paul Cézanne |
+| Claroscuro | `assets/obras/ronda_noche.jpg` | Modelado mediante claroscuro: La ronda de noche de Rembrandt |
+| Collage | `assets/obras/mesa_musico_gris.jpg` | Collage y cubismo sintético: La mesa del músico de Juan Gris |
+| Dripping | `assets/obras/composicion_1_pollock.jpg` | Técnica del dripping: Composición 1 de Jackson Pollock |
+| Escorzo | `assets/glosario/escorzo.jpg` | Escorzo extremo: Lamentación sobre Cristo muerto de Andrea Mantegna |
+| Esfumado (sfumato) | `assets/glosario/esfumado.jpg` | Técnica del esfumado (sfumato): La Gioconda de Leonardo da Vinci |
+| Óleo | `assets/glosario/oleo.jpg` | Pintura al óleo: El matrimonio Arnolfini de Jan van Eyck |
+| Perspectiva aérea | `assets/obras/las_meninas.jpg` | Perspectiva aérea y atmósfera: Las Meninas de Diego Velázquez |
+| Perspectiva lineal | `assets/obras/escuela_atenas.jpg` | Perspectiva lineal geométrica: La escuela de Atenas de Rafael |
+| Tenebrismo | `assets/obras/vocacion_san_mateo.jpg` | Tenebrismo barroco: La vocación de San Mateo de Caravaggio |
+| Abstracción | `assets/glosario/abstraccion.jpg` | Abstracción geométrica y lírica: Composición VIII de Vasili Kandinsky |
+| Dadaísmo | `assets/obras/la_fuente_duchamp.jpg` | Dadaísmo y ready-made: La fuente de Marcel Duchamp |
+| Expresionismo | `assets/obras/el_grito.jpg` | Expresionismo pictórico: El grito de Edvard Munch |
+| Iconografía e iconología | `assets/obras/nacimiento_venus.jpg` | Programa iconográfico e iconológico: El nacimiento de Venus de Botticelli |
+| Land art | `assets/obras/spiral_jetty.jpg` | Land art: Spiral Jetty de Robert Smithson |
+| Performance | `assets/obras/artista_presente.jpg` | Performance contemporánea: La artista está presente de Marina Abramović |
+| Videoarte | `assets/obras/the_crossing_viola.jpg` | Videoarte contemporáneo: The Crossing de Bill Viola |
+| Arco fajón (o perpiaño) | `assets/glosario/arco_fajon.jpg` | Arcos fajones transversales reforzando la bóveda de cañón (Catedral de Santiago · Vocabulario PAU) |
+| Arco formero | `assets/glosario/arco_formero.jpg` | Arcos formeros longitudinales separando las naves (Vocabulario PAU) |
+| Pilastra | `assets/glosario/pilastra.jpg` | Pilastras clásicas adosadas en la fachada del Palacio Rucellai (Vocabulario PAU) |
+| Schiacciato (o stiacciato) | `assets/glosario/schiacciato.jpg` | Relieve schiacciato renacentista con transición pictórica de planos (Vocabulario PAU) |
+| Ataurique | `assets/glosario/ataurique.jpg` | Decoración vegetal estilizada (ataurique) en yesería hispanomusulmana |
+| Parteluz (o mainel) | `assets/glosario/parteluz.jpg` | Parteluz esculpido dividiendo en dos vanos la portada medieval |
+| Bajorrelieve y altorrelieve | `assets/glosario/bajorrelieve_altorrelieve.jpg` | Altorrelieve escultórico en el friso del Altar de Pérgamo |
+| Imaginería | `assets/glosario/imagineria.jpg` | Imaginería barroca española en madera policromada (Museo Salzillo, Murcia) |

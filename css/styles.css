@@ -921,28 +921,52 @@ textarea:focus {
 /* SECCIÓN 4: Glosario */
 .glossary-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .glossary-entry {
   background: var(--bg-page);
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius);
-  padding: 18px 20px;
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 180ms var(--ease);
 }
 
-.glossary-entry.has-diagram {
-  grid-template-columns: 1fr 164px;
-  align-items: start;
-  gap: 16px;
+.glossary-entry:hover {
+  border-color: var(--accent);
+}
+
+.glossary-media {
+  aspect-ratio: 4 / 3;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-hairline);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.glossary-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.glossary-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
 }
 
 .glossary-entry h3 {
-  margin: 0 0 4px;
+  margin: 0;
   font-size: var(--text-body);
   font-weight: 600;
 }
@@ -950,26 +974,26 @@ textarea:focus {
 .glossary-disc {
   font-size: var(--text-sm);
   color: var(--ink-secondary);
-  margin-bottom: 6px;
 }
 
 .glossary-def {
-  margin: 0 0 8px;
+  margin: 0;
   font-size: var(--text-sm);
   color: var(--ink-primary);
 }
 
 .glossary-example {
-  margin: 0;
+  margin: 4px 0 0;
   font-size: var(--text-sm);
   color: var(--ink-secondary);
 }
 
-.glossary-diagram svg {
-  width: 100%;
-  height: auto;
-  border: 1px solid var(--border-hairline);
-  border-radius: var(--radius);
+.glossary-caption {
+  margin: auto 0 0;
+  padding-top: 8px;
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--border-hairline);
 }
 
 /* SECCIÓN 5: Tests y entrenamiento PAU */
@@ -1222,7 +1246,8 @@ textarea:focus {
   .filter-search {
     grid-column: 1 / -1;
   }
-  .catalog-grid {
+  .catalog-grid,
+  .glossary-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .detail-header,
@@ -1282,11 +1307,9 @@ textarea:focus {
 
 @media (max-width: 560px) {
   .catalog-grid,
+  .glossary-grid,
   .periods-list,
   .masthead-metrics {
-    grid-template-columns: 1fr;
-  }
-  .glossary-entry.has-diagram {
     grid-template-columns: 1fr;
   }
   .modal-body {

@@ -11,7 +11,9 @@
     "license": "CC BY-SA 3.0",
     "orig_size": "1181x789",
     "saved_size": "1181x789",
-    "url": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+    "width": 1181,
+    "height": 789
   },
   {
     "id": "partenon",
@@ -25,7 +27,9 @@
     "license": "CC0",
     "orig_size": "4389x2995",
     "saved_size": "1800x1228",
-    "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_Ath%C3%A8nes_Gr%C3%A8ce.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_Ath%C3%A8nes_Gr%C3%A8ce.jpg",
+    "width": 1800,
+    "height": 1228
   },
   {
     "id": "erecteion",
@@ -39,7 +43,10 @@
     "license": "CC0",
     "orig_size": "1570x3788",
     "saved_size": "746x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Caryatid,_Erechtheion,_Athens-_MET_2016.94.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+    "width": 1800,
+    "height": 1198,
+    "credit": "Wikimedia Commons (CC0)"
   },
   {
     "id": "doriforo",
@@ -53,7 +60,9 @@
     "license": "CC BY 4.0",
     "orig_size": "3264x4928",
     "saved_size": "1192x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232522-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232522-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg",
+    "width": 1192,
+    "height": 1800
   },
   {
     "id": "laocoonte",
@@ -67,7 +76,9 @@
     "license": "CC BY-SA 4.0",
     "orig_size": "6000x4000",
     "saved_size": "1800x1200",
-    "url": "https://commons.wikimedia.org/wiki/File:The_Vatican_Museums_(_Ank_Kumar,_Infosys_Limited)_04.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:The_Vatican_Museums_(_Ank_Kumar,_Infosys_Limited)_04.jpg",
+    "width": 1800,
+    "height": 1200
   },
   {
     "id": "teatro_cartagena",
@@ -81,7 +92,10 @@
     "license": "Public domain",
     "orig_size": "1200x900",
     "saved_size": "1200x900",
-    "url": "https://commons.wikimedia.org/wiki/File:Teatro_romano_cartagena.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Teatro_Romano_Cartagena_vista_panor%C3%A1mica.jpg",
+    "width": 1800,
+    "height": 536,
+    "credit": "Wikimedia Commons (CC BY-SA 4.0)"
   },
   {
     "id": "coliseo",
@@ -95,7 +109,9 @@
     "license": "CC BY-SA 4.0",
     "orig_size": "6000x4000",
     "saved_size": "1800x1200",
-    "url": "https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_01.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_01.jpg",
+    "width": 1800,
+    "height": 1200
   },
   {
     "id": "panteon",
@@ -109,7 +125,10 @@
     "license": "CC0",
     "orig_size": "3928x3138",
     "saved_size": "1800x1438",
-    "url": "https://commons.wikimedia.org/wiki/File:Exterieur_van_het_Pantheon_in_Rome_The_Pantheon_(titel_op_object),_RP-F-F01143-X.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Rome_Pantheon_front.jpg",
+    "width": 1800,
+    "height": 1111,
+    "credit": "Wikimedia Commons (CC BY-SA 2.5)"
   },
   {
     "id": "acueducto_segovia",
@@ -123,7 +142,9 @@
     "license": "CC0",
     "orig_size": "3030x2016",
     "saved_size": "1800x1197",
-    "url": "https://commons.wikimedia.org/wiki/File:Aqueduc_romain_S%C3%A9govie_d%C3%A9tail_Spain.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Aqueduc_romain_S%C3%A9govie_d%C3%A9tail_Spain.jpg",
+    "width": 1800,
+    "height": 1197
   },
   {
     "id": "columna_trajano",
@@ -137,7 +158,10 @@
     "license": "CC0",
     "orig_size": "4312x2246",
     "saved_size": "1800x938",
-    "url": "https://commons.wikimedia.org/wiki/File:Forum_van_Trajanus_te_Rome,_met_op_de_achtergrond_de_Santa_Maria_di_Loreto_Trajan%27s_Forum_and_column_(147_feet_high),(N.W.),_Rome,_Italy._(titel_op_object),_RP-F-F07329.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Colonna_Traiana_-_Roma.jpg",
+    "width": 1161,
+    "height": 1800,
+    "credit": "Wikimedia Commons (CC BY-SA 4.0)"
   },
   {
     "id": "augusto_prima_porta",
@@ -151,7 +175,9 @@
     "license": "CC BY-SA 3.0",
     "orig_size": "1500x2250",
     "saved_size": "1200x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Statue-Augustus_white_background.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Statue-Augustus_white_background.jpg",
+    "width": 1200,
+    "height": 1800
   },
   {
     "id": "santa_sofia",
@@ -165,7 +191,10 @@
     "license": "CC0",
     "orig_size": "3615x2457",
     "saved_size": "1800x1223",
-    "url": "https://commons.wikimedia.org/wiki/File:HagiaSophia1959.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg",
+    "width": 1800,
+    "height": 1201,
+    "credit": "Wikimedia Commons (CC BY-SA 3.0)"
   },
   {
     "id": "san_vital_ravena",
@@ -179,7 +208,9 @@
     "license": "CC BY-SA 4.0",
     "orig_size": "1422x1694",
     "saved_size": "1422x1694",
-    "url": "https://commons.wikimedia.org/wiki/File:Emperor_Justinian_I,_Bishop_of_Ravenna_Maximianus_and_their_retinues_Copy_of_a_mosaic_dating_from_547_San_Vitale_Ravenna_Deposit_of_the_metropolitan_museum_of_art,_NY.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Emperor_Justinian_I,_Bishop_of_Ravenna_Maximianus_and_their_retinues_Copy_of_a_mosaic_dating_from_547_San_Vitale_Ravenna_Deposit_of_the_metropolitan_museum_of_art,_NY.jpg",
+    "width": 1422,
+    "height": 1694
   },
   {
     "id": "santa_maria_naranco",
@@ -193,7 +224,10 @@
     "license": "CC0",
     "orig_size": "960x1280",
     "saved_size": "960x1280",
-    "url": "https://commons.wikimedia.org/wiki/File:Oviedo_-_Santa_Maria_del_Naranco_12.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_del_Naranco,_Oviedo.jpg",
+    "width": 1800,
+    "height": 678,
+    "credit": "Wikimedia Commons (CC BY-SA 4.0)"
   },
   {
     "id": "mezquita_cordoba",
@@ -207,7 +241,9 @@
     "license": "CC BY-SA 2.0",
     "orig_size": "4288x2848",
     "saved_size": "1800x1195",
-    "url": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
+    "width": 1800,
+    "height": 1195
   },
   {
     "id": "mezquita_cordoba_planta",
@@ -221,13 +257,15 @@
     "license": "Public domain",
     "orig_size": "3000x2276",
     "saved_size": "1800x1366",
-    "url": "https://commons.wikimedia.org/wiki/File:Planta_de_la_catedral-mezquita_de_C%C3%B3rdoba.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Planta_de_la_catedral-mezquita_de_C%C3%B3rdoba.jpg",
+    "width": 1800,
+    "height": 1366
   },
   {
     "id": "flautista_santa_clara",
     "artwork": "La flautista de Santa Clara la Real",
-    "status": "PENDIENTE",
-    "local_file": "",
+    "status": "VALIDADA",
+    "local_file": "assets/obras/flautista_santa_clara.jpg",
     "commons_file": "",
     "author": "—",
     "date": "—",
@@ -235,7 +273,10 @@
     "license": "—",
     "orig_size": "—",
     "saved_size": "—",
-    "url": ""
+    "url": "",
+    "width": 407,
+    "height": 512,
+    "credit": "Museo de Santa Clara (Murcia) · Dossier oficial PAU Región de Murcia"
   },
   {
     "id": "patio_leones",
@@ -249,7 +290,9 @@
     "license": "CC0",
     "orig_size": "4592x3056",
     "saved_size": "1800x1198",
-    "url": "https://commons.wikimedia.org/wiki/File:Columns_arches_Patio_de_los_Leones,_Alhambra,_Granada,_Andalusia,_Spain.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Columns_arches_Patio_de_los_Leones,_Alhambra,_Granada,_Andalusia,_Spain.jpg",
+    "width": 1800,
+    "height": 1198
   },
   {
     "id": "san_clemente_tahull",
@@ -263,7 +306,9 @@
     "license": "Public domain",
     "orig_size": "1704x2272",
     "saved_size": "1350x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Pantocr%C3%A0tor_de_Ta%C3%BCll.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Pantocr%C3%A0tor_de_Ta%C3%BCll.jpg",
+    "width": 1350,
+    "height": 1800
   },
   {
     "id": "catedral_amiens",
@@ -277,7 +322,9 @@
     "license": "CC BY 4.0",
     "orig_size": "2375x4432",
     "saved_size": "965x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Amiens,_cathedral_Notre-Dame,_the_west_facade.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Amiens,_cathedral_Notre-Dame,_the_west_facade.JPG",
+    "width": 965,
+    "height": 1800
   },
   {
     "id": "puerta_sarmental",
@@ -291,7 +338,10 @@
     "license": "Public domain",
     "orig_size": "3776x5660",
     "saved_size": "1201x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:040_Burgos_Die_Puerta_del_Sarmental_der_Kathedrale.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sarmental._Catedral_de_Burgos.jpg",
+    "width": 1800,
+    "height": 1800,
+    "credit": "Wikimedia Commons (CC BY 3.0)"
   },
   {
     "id": "cupula_florencia",
@@ -305,7 +355,10 @@
     "license": "CC0",
     "orig_size": "2592x2568",
     "saved_size": "1800x1783",
-    "url": "https://commons.wikimedia.org/wiki/File:Duomo_Brunelleschi_Florence_terrace_Uffizi.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Firenze_-_Cattedrale_di_Santa_Maria_del_Fiore_-_2023-09-26_13-17-23_002.jpg",
+    "width": 1016,
+    "height": 1800,
+    "credit": "Wikimedia Commons (CC BY-SA 4.0)"
   },
   {
     "id": "tributo_moneda",
@@ -319,7 +372,9 @@
     "license": "Public domain",
     "orig_size": "2200x1015",
     "saved_size": "1800x830",
-    "url": "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:The_Tribute_Money_by_Masaccio.jpg",
+    "width": 1800,
+    "height": 830
   },
   {
     "id": "david_donatello",
@@ -333,7 +388,9 @@
     "license": "CC BY-SA 3.0",
     "orig_size": "3269x5355",
     "saved_size": "1099x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:David,_Donatello,_ca._1440,_Bargello_Florenz-01.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:David,_Donatello,_ca._1440,_Bargello_Florenz-01.jpg",
+    "width": 1099,
+    "height": 1800
   },
   {
     "id": "nacimiento_venus",
@@ -347,7 +404,9 @@
     "license": "Public domain",
     "orig_size": "6000x3768",
     "saved_size": "1800x1131",
-    "url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_ProjectFXD.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_ProjectFXD.jpg",
+    "width": 1800,
+    "height": 1131
   },
   {
     "id": "ultima_cena",
@@ -361,7 +420,9 @@
     "license": "Public domain",
     "orig_size": "5076x2645",
     "saved_size": "1800x938",
-    "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg",
+    "width": 1800,
+    "height": 938
   },
   {
     "id": "david_miguel_angel",
@@ -375,7 +436,9 @@
     "license": "CC0",
     "orig_size": "3024x4032",
     "saved_size": "1350x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:El_David_de_Miguel_Angel.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:El_David_de_Miguel_Angel.jpg",
+    "width": 1350,
+    "height": 1800
   },
   {
     "id": "escuela_atenas",
@@ -389,7 +452,10 @@
     "license": "Public domain",
     "orig_size": "6000x4000",
     "saved_size": "1800x1200",
-    "url": "https://commons.wikimedia.org/wiki/File:%22School_of_Athens%22_by_Raphael,_Raphael_Rooms,_Vatican_Museum_(48466167851).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "width": 1800,
+    "height": 1396,
+    "credit": "Rafael Sanzio · Museos Vaticanos · Wikimedia Commons (Dominio público)"
   },
   {
     "id": "juicio_final",
@@ -403,7 +469,9 @@
     "license": "Public domain",
     "orig_size": "3991x4395",
     "saved_size": "1635x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg",
+    "width": 1635,
+    "height": 1800
   },
   {
     "id": "isabel_valois_anguissola",
@@ -417,7 +485,9 @@
     "license": "Public domain",
     "orig_size": "1139x1920",
     "saved_size": "1068x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Elizabeth.of.Valois.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Elizabeth.of.Valois.JPG",
+    "width": 1068,
+    "height": 1800
   },
   {
     "id": "plaza_san_pedro",
@@ -431,7 +501,9 @@
     "license": "CC BY-SA 3.0",
     "orig_size": "4200x2359",
     "saved_size": "1800x1011",
-    "url": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg",
+    "width": 1800,
+    "height": 1011
   },
   {
     "id": "san_carlo_quattro_fontane",
@@ -445,7 +517,9 @@
     "license": "Public domain",
     "orig_size": "2320x1625",
     "saved_size": "1800x1261",
-    "url": "https://commons.wikimedia.org/wiki/File:Dome_San_Carlo_alle_Quattro_Fontane_2006.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Dome_San_Carlo_alle_Quattro_Fontane_2006.jpg",
+    "width": 1800,
+    "height": 1261
   },
   {
     "id": "david_bernini",
@@ -459,7 +533,9 @@
     "license": "CC0",
     "orig_size": "4498x3213",
     "saved_size": "1800x1285",
-    "url": "https://commons.wikimedia.org/wiki/File:David_by_Bernini,_1623-1624,_Villa_Borghese,_Rome.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:David_by_Bernini,_1623-1624,_Villa_Borghese,_Rome.jpg",
+    "width": 1800,
+    "height": 1285
   },
   {
     "id": "extasis_santa_teresa",
@@ -473,7 +549,10 @@
     "license": "CC0",
     "orig_size": "3000x2000",
     "saved_size": "1800x1200",
-    "url": "https://commons.wikimedia.org/wiki/File:Ecstasy_of_St_Theresa_by_Bernini_Santa_Maria_della_Vittoria_15042017_01.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Ecstasy_of_Saint_Teresa_September_2015-2a.jpg",
+    "width": 1136,
+    "height": 1800,
+    "credit": "Wikimedia Commons (CC BY-SA 4.0)"
   },
   {
     "id": "vocacion_san_mateo",
@@ -487,7 +566,9 @@
     "license": "Public domain",
     "orig_size": "1283x1200",
     "saved_size": "1283x1200",
-    "url": "https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Caravaggio,_Michelangelo_Merisi_da_-_The_Calling_of_Saint_Matthew_-_1599-1600_(hi_res).jpg",
+    "width": 1283,
+    "height": 1200
   },
   {
     "id": "triunfo_baco_ariadna",
@@ -501,7 +582,9 @@
     "license": "Public domain",
     "orig_size": "1213x1000",
     "saved_size": "1213x1000",
-    "url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Triumph_of_Bacchus_and_Ariadne_-_WGA04457.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Annibale_Carracci_-_Triumph_of_Bacchus_and_Ariadne_-_WGA04457.jpg",
+    "width": 1213,
+    "height": 1000
   },
   {
     "id": "autorretrato_gentileschi",
@@ -515,7 +598,9 @@
     "orig_size": "3767x5088",
     "saved_size": "1333x1800",
     "url": "https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg",
-    "commons_file": "File:Self-portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg"
+    "commons_file": "File:Self-portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg",
+    "width": 1333,
+    "height": 1800
   },
   {
     "id": "ronda_noche",
@@ -529,7 +614,9 @@
     "license": "Public domain",
     "orig_size": "3344x2796",
     "saved_size": "1800x1505",
-    "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn-De_Nachtwacht-1642.jpg",
+    "width": 1800,
+    "height": 1505
   },
   {
     "id": "las_meninas",
@@ -543,7 +630,9 @@
     "license": "Public domain",
     "orig_size": "4344x5000",
     "saved_size": "1564x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_EarthFXD.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_EarthFXD.jpg",
+    "width": 1564,
+    "height": 1800
   },
   {
     "id": "las_hilanderas",
@@ -557,7 +646,9 @@
     "license": "Public domain",
     "orig_size": "2911x2008",
     "saved_size": "1800x1242",
-    "url": "https://commons.wikimedia.org/wiki/File:Velazquez-las_hilanderas.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Velazquez-las_hilanderas.jpg",
+    "width": 1800,
+    "height": 1242
   },
   {
     "id": "imafronte_murcia",
@@ -571,7 +662,9 @@
     "license": "CC BY-SA 4.0",
     "orig_size": "6432x3216",
     "saved_size": "1800x900",
-    "url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Murcia_-_Plaza_del_Cardenal_Belluga.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Murcia_-_Plaza_del_Cardenal_Belluga.jpg",
+    "width": 1800,
+    "height": 900
   },
   {
     "id": "oracion_huerto_salzillo",
@@ -585,7 +678,9 @@
     "license": "CC0",
     "orig_size": "2880x2182",
     "saved_size": "1800x1364",
-    "url": "https://commons.wikimedia.org/wiki/File:La_oraci%C3%B3n_en_el_huerto_20231222_02.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:La_oraci%C3%B3n_en_el_huerto_20231222_02.jpg",
+    "width": 1800,
+    "height": 1364
   },
   {
     "id": "juramento_horacios",
@@ -599,7 +694,9 @@
     "license": "Public domain",
     "orig_size": "3600x2844",
     "saved_size": "1800x1422",
-    "url": "https://commons.wikimedia.org/wiki/File:%22Oath_of_the_Horatii%22_by_Jacques-Louis_David.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:%22Oath_of_the_Horatii%22_by_Jacques-Louis_David.jpg",
+    "width": 1800,
+    "height": 1422
   },
   {
     "id": "familia_carlos_iv",
@@ -613,7 +710,9 @@
     "license": "Public domain",
     "orig_size": "3051x2490",
     "saved_size": "1800x1469",
-    "url": "https://commons.wikimedia.org/wiki/File:La_familia_de_Carlos_IV,_Francisco_de_Goya.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:La_familia_de_Carlos_IV,_Francisco_de_Goya.jpg",
+    "width": 1800,
+    "height": 1469
   },
   {
     "id": "fusilamientos_3_mayo",
@@ -627,7 +726,9 @@
     "license": "Public domain",
     "orig_size": "29294x22626",
     "saved_size": "1800x1390",
-    "url": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg",
+    "width": 1800,
+    "height": 1390
   },
   {
     "id": "caminante_mar_nubes",
@@ -641,7 +742,9 @@
     "license": "Public domain",
     "orig_size": "1100x1399",
     "saved_size": "1100x1399",
-    "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_Wanderer_%C3%BCber_dem_Nebelmeer.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_Wanderer_%C3%BCber_dem_Nebelmeer.jpg",
+    "width": 1100,
+    "height": 1399
   },
   {
     "id": "taller_pintor",
@@ -655,7 +758,9 @@
     "license": "Public domain",
     "orig_size": "16951x9989",
     "saved_size": "1800x1060",
-    "url": "https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Courbet_LAtelier_du_peintre.jpg",
+    "width": 1800,
+    "height": 1060
   },
   {
     "id": "impresion_sol_naciente",
@@ -669,7 +774,9 @@
     "license": "Public domain",
     "orig_size": "1600x1245",
     "saved_size": "1600x1245",
-    "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant.jpg",
+    "width": 1600,
+    "height": 1245
   },
   {
     "id": "nino_gato_cassatt",
@@ -683,7 +790,10 @@
     "license": "Public domain",
     "orig_size": "963x1536",
     "saved_size": "963x1536",
-    "url": "https://commons.wikimedia.org/wiki/File:Ellen_holding_a_cat,_looking_left_LCCN2002706085.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Ellen_holding_a_cat,_looking_left_LCCN2002706085.jpg",
+    "width": 1588,
+    "height": 1262,
+    "credit": "Colección PAU Región de Murcia · Dossier oficial Mary Cassatt"
   },
   {
     "id": "manzanas_naranjas_cezanne",
@@ -697,7 +807,9 @@
     "license": "Public domain",
     "orig_size": "6016x4016",
     "saved_size": "1800x1202",
-    "url": "https://commons.wikimedia.org/wiki/File:Pommes_et_oranges,_par_Paul_C%C3%A9zanne,_Mus%C3%A9e_d%27Orsay,_Paris_(36322958725).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Pommes_et_oranges,_par_Paul_C%C3%A9zanne,_Mus%C3%A9e_d%27Orsay,_Paris_(36322958725).jpg",
+    "width": 1800,
+    "height": 1202
   },
   {
     "id": "noche_estrellada",
@@ -711,7 +823,10 @@
     "license": "Public domain",
     "orig_size": "29696x29696",
     "saved_size": "1800x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project-x0-y0.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:VanGogh-starry_night_ballance1.jpg",
+    "width": 1800,
+    "height": 1437,
+    "credit": "Vincent van Gogh · MoMA · Wikimedia Commons (Dominio público)"
   },
   {
     "id": "el_grito",
@@ -725,7 +840,9 @@
     "license": "Public domain",
     "orig_size": "3223x4000",
     "saved_size": "1450x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
+    "width": 1450,
+    "height": 1800
   },
   {
     "id": "torre_eiffel",
@@ -739,13 +856,16 @@
     "license": "Public domain",
     "orig_size": "1518x1082",
     "saved_size": "1518x1082",
-    "url": "https://commons.wikimedia.org/wiki/File:Eiffel_tower_at_Exposition_Universelle,_Paris,_1889.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg",
+    "width": 972,
+    "height": 1800,
+    "credit": "Wikimedia Commons (Dominio público)"
   },
   {
     "id": "joven_mandolina",
     "artwork": "La joven de la mandolina (Fanny Tellier)",
-    "status": "PENDIENTE",
-    "local_file": "",
+    "status": "VALIDADA",
+    "local_file": "assets/obras/joven_mandolina.jpg",
     "commons_file": "",
     "author": "—",
     "date": "—",
@@ -753,7 +873,10 @@
     "license": "—",
     "orig_size": "—",
     "saved_size": "—",
-    "url": ""
+    "url": "",
+    "width": 357,
+    "height": 484,
+    "credit": "Museum of Modern Art (MoMA) · Dossier oficial PAU Región de Murcia"
   },
   {
     "id": "mesa_musico_gris",
@@ -767,7 +890,9 @@
     "license": "Public domain",
     "orig_size": "1471x2250",
     "saved_size": "1177x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Abstraction_(Guitar_and_Glass)_(1913).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Abstraction_(Guitar_and_Glass)_(1913).jpg",
+    "width": 1177,
+    "height": 1800
   },
   {
     "id": "la_fuente_duchamp",
@@ -781,7 +906,9 @@
     "license": "CC0",
     "orig_size": "2826x3910",
     "saved_size": "1301x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:The_blind_man_MET_b1120124_004.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:The_blind_man_MET_b1120124_004.jpg",
+    "width": 1301,
+    "height": 1800
   },
   {
     "id": "pabellon_barcelona",
@@ -795,7 +922,9 @@
     "license": "CC BY-SA 2.0",
     "orig_size": "4272x2848",
     "saved_size": "1800x1200",
-    "url": "https://commons.wikimedia.org/wiki/File:%22Pavell%C3%B3_Mies_van_der_Rohe%22.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:%22Pavell%C3%B3_Mies_van_der_Rohe%22.jpg",
+    "width": 1800,
+    "height": 1200
   },
   {
     "id": "casa_cascada",
@@ -809,7 +938,9 @@
     "license": "CC0",
     "orig_size": "3648x5472",
     "saved_size": "1200x1800",
-    "url": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_DSC05639.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Fallingwater_-_DSC05639.JPG",
+    "width": 1200,
+    "height": 1800
   },
   {
     "id": "guernica",
@@ -823,13 +954,16 @@
     "license": "CC0",
     "orig_size": "4032x3024",
     "saved_size": "1800x1350",
-    "url": "https://commons.wikimedia.org/wiki/File:Guernica_en_el_Museo_Nacional_Reina_Sofia.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Guernica_en_el_Museo_Nacional_Reina_Sofia.jpg",
+    "width": 2048,
+    "height": 927,
+    "credit": "Museo Nacional Centro de Arte Reina Sofía · Dossier oficial PAU Región de Murcia"
   },
   {
     "id": "dos_fridas",
     "artwork": "Las dos Fridas",
-    "status": "PENDIENTE",
-    "local_file": "",
+    "status": "VALIDADA",
+    "local_file": "assets/obras/dos_fridas.jpg",
     "commons_file": "",
     "author": "—",
     "date": "—",
@@ -837,13 +971,16 @@
     "license": "—",
     "orig_size": "—",
     "saved_size": "—",
-    "url": ""
+    "url": "",
+    "width": 1500,
+    "height": 1512,
+    "credit": "Museo de Arte Moderno (Ciudad de México) · Dossier oficial PAU Región de Murcia"
   },
   {
     "id": "composicion_1_pollock",
     "artwork": "Composición 1 (Number 1A / Acción pictórica)",
-    "status": "PENDIENTE",
-    "local_file": "",
+    "status": "VALIDADA",
+    "local_file": "assets/obras/composicion_1_pollock.jpg",
     "commons_file": "",
     "author": "—",
     "date": "—",
@@ -851,13 +988,16 @@
     "license": "—",
     "orig_size": "—",
     "saved_size": "—",
-    "url": ""
+    "url": "",
+    "width": 1473,
+    "height": 730,
+    "credit": "Museum of Modern Art (MoMA) · Dossier oficial PAU Región de Murcia"
   },
   {
     "id": "marilyn_warhol",
     "artwork": "Retrato de Marilyn (Marilyn Diptych)",
-    "status": "PENDIENTE",
-    "local_file": "",
+    "status": "VALIDADA",
+    "local_file": "assets/obras/marilyn_warhol.jpg",
     "commons_file": "",
     "author": "—",
     "date": "—",
@@ -865,7 +1005,10 @@
     "license": "—",
     "orig_size": "—",
     "saved_size": "—",
-    "url": ""
+    "url": "",
+    "width": 448,
+    "height": 448,
+    "credit": "Colección Andy Warhol · Dossier oficial PAU Región de Murcia"
   },
   {
     "id": "spiral_jetty",
@@ -879,13 +1022,15 @@
     "license": "Public domain",
     "orig_size": "5184x2648",
     "saved_size": "1800x920",
-    "url": "https://commons.wikimedia.org/wiki/File:The_Spiral_Jetty.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:The_Spiral_Jetty.jpg",
+    "width": 1800,
+    "height": 920
   },
   {
     "id": "the_crossing_viola",
     "artwork": "The Crossing (Bill Viola)",
-    "status": "PENDIENTE",
-    "local_file": "",
+    "status": "VALIDADA",
+    "local_file": "assets/obras/the_crossing_viola.jpg",
     "commons_file": "",
     "author": "—",
     "date": "—",
@@ -893,7 +1038,10 @@
     "license": "—",
     "orig_size": "—",
     "saved_size": "—",
-    "url": ""
+    "url": "",
+    "width": 1396,
+    "height": 1000,
+    "credit": "Solomon R. Guggenheim Museum · Dossier oficial PAU Región de Murcia"
   },
   {
     "id": "high_line",
@@ -907,7 +1055,9 @@
     "license": "CC BY-SA 4.0",
     "orig_size": "1860x1385",
     "saved_size": "1800x1340",
-    "url": "https://commons.wikimedia.org/wiki/File:High_Line_20th_Street_looking_downtown.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:High_Line_20th_Street_looking_downtown.jpg",
+    "width": 1800,
+    "height": 1340
   },
   {
     "id": "artista_presente",
@@ -921,6 +1071,8 @@
     "license": "CC BY 2.0",
     "orig_size": "3264x2448",
     "saved_size": "1800x1350",
-    "url": "https://commons.wikimedia.org/wiki/File:Marina_Abramovi%C4%87_at_MoMA_(4616781233).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Marina_Abramovi%C4%87_at_MoMA_(4616781233).jpg",
+    "width": 1800,
+    "height": 1350
   }
 ]

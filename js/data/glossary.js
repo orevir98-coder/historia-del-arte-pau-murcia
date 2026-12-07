@@ -1,7 +1,9 @@
 // Glosario técnico ilustrado basado en el vocabulario oficial PAU Región de Murcia
-// Incluye todos los términos del documento "Cuestiones semiabiertas: vocabulario artístico" + repertorio oficial PAU
+// Los 60 términos incluyen fotografías reales verificadas (sin dibujos SVG)
 
-export const GLOSSARY_TERMS = [
+import { GLOSSARY_MEDIA } from "./glossary_media.js";
+
+const RAW_GLOSSARY_TERMS = [
   // --- Arquitectura ---
   {
     term: "Ábside",
@@ -490,3 +492,16 @@ export const GLOSSARY_TERMS = [
     diagram: null
   }
 ];
+
+export const GLOSSARY_TERMS = RAW_GLOSSARY_TERMS.map((item) => {
+  const media = GLOSSARY_MEDIA[item.term] || {};
+  return {
+    term: item.term,
+    discipline: item.discipline,
+    pauOfficial: item.pauOfficial,
+    definition: item.definition,
+    example: item.example,
+    image: media.image || "",
+    imageCaption: media.caption || ""
+  };
+});

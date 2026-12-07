@@ -91,7 +91,7 @@ function initNavigation() {
 
   // Actualizar métricas reales de la cabecera
   el("metric-pau").textContent = String(ARTWORKS.filter((w) => w.category === "Obra PAU").length);
-  el("metric-emb").textContent = String(ARTWORKS.filter((w) => w.category === "Obra emblemática").length);
+  el("metric-emb").textContent = String(ARTWORKS.filter((w) => w.category === "Obra destacada").length);
   el("metric-gloss").textContent = String(GLOSSARY_TERMS.length);
 }
 
@@ -566,17 +566,27 @@ function renderGlossary() {
   });
 
   el("glossary-count").textContent = `Mostrando ${filtered.length} de ${GLOSSARY_TERMS.length} términos oficiales del vocabulario PAU`;
-  el("glossary-grid").innerHTML = filtered.map((t) => `
-    <article class="glossary-entry ${t.diagram ? "has-diagram" : ""}">
-      <div>
+  el("glossary-grid").innerHTML = filtered.map((t, idx) => `
+    <article class="glossary-entry">
+      <div class="glossary-media" data-gloss-idx="${idx}">
+        <img src="${escapeHtml(t.image)}" alt="${escapeHtml(t.imageCaption || t.term)}" loading="lazy" />
+      </div>
+      <div class="glossary-body">
         <div class="glossary-disc">${escapeHtml(t.discipline)} · vocabulario oficial PAU</div>
         <h3>${escapeHtml(t.term)}</h3>
         <p class="glossary-def">${escapeHtml(t.definition)}</p>
         <p class="glossary-example"><strong>Ejemplo.</strong> ${escapeHtml(t.example)}</p>
+        ${t.imageCaption ? `<p class="glossary-caption">${escapeHtml(t.imageCaption)}</p>` : ""}
       </div>
-      ${t.diagram ? `<div class="glossary-diagram" aria-label="Esquema de ${escapeHtml(t.term)}">${t.diagram}</div>` : ""}
     </article>
   `).join("");
+
+  el("glossary-grid").querySelectorAll(".glossary-media").forEach((box) => {
+    const item = filtered[Number(box.dataset.glossIdx)];
+    if (item && item.image) {
+      box.addEventListener("click", () => openLightbox(item.image, `${item.term} — ${item.imageCaption || item.example}`));
+    }
+  });
 }
 
 // =========================================================
@@ -801,12 +811,14 @@ function renderVocabTest() {
     <div class="test-controls-row">
       <div>
         <strong>Modalidad 3: test de vocabulario artístico y arquitectónico (Bloque IV PAU)</strong>
-        <p style="margin:4px 0 0;color:var(--ink-secondary);font-size:0.85rem;">Identifica el término oficial a partir de su definición académica y, cuando existe, de su esquema gráfico.</p>
+        <p style="margin:4px 0 0;color:var(--ink-secondary);font-size:0.85rem;">Identifica el término oficial a partir de su definición académica y su fotografía ilustrativa.</p>
       </div>
       <span style="font-size:0.85rem;color:var(--ink-secondary);">Disciplina: ${escapeHtml(target.discipline.toLowerCase())}</span>
     </div>
-    <div class="${target.diagram ? "visual-quiz-grid" : ""}">
-      ${target.diagram ? `<div class="quiz-image-box" style="min-height:180px;">${target.diagram}</div>` : ""}
+    <div class="visual-quiz-grid">
+      <div class="quiz-image-box" style="min-height:240px;">
+        <img src="${escapeHtml(target.image)}" alt="Fotografía ilustrativa del concepto PAU" />
+      </div>
       <div>
         <h3 class="quiz-question-title">${escapeHtml(target.definition)}</h3>
         <div class="quiz-options" id="vocab-options">

@@ -237,8 +237,8 @@ export const ARTWORKS_PART_2 = [
     periodId: "neoclasicismo-goya",
     style: "Neoclasicismo",
     discipline: "Pintura",
-    category: "Obra emblemática",
-    pauRef: "Obra emblemática · Neoclasicismo",
+    category: "Obra destacada",
+    pauRef: "Obra destacada · Neoclasicismo",
     location: "Museo del Louvre, París (Francia)",
     technique: "Óleo sobre lienzo (330 × 425 cm)",
     identificacion: "Pintura de historia al óleo pintada en Roma por Jacques-Louis David en 1784 por encargo de la Corona francesa y conservada en el Museo del Louvre.",
@@ -332,7 +332,7 @@ export const ARTWORKS_PART_2 = [
     periodId: "impresionismo-postimpresionismo",
     style: "Impresionismo",
     discipline: "Pintura",
-    category: "Obra emblemática",
+    category: "Obra destacada",
     pauRef: "Tema PAU 7: siglo XIX (Impresionismo)",
     location: "Museo Marmottan Monet, París (Francia)",
     technique: "Óleo sobre lienzo (48 × 63 cm)",
@@ -606,7 +606,7 @@ export const ARTWORKS_PART_2 = [
     contexto: "Realizada inmediatamente después de la trágica muerte de Marilyn Monroe en plena expansión de la sociedad de consumo, la televisión y la publicidad de masas estadounidense. El Pop Art reacciona frente al subjetivismo heroico del expresionismo abstracto adoptando los iconos y procesos mecánicos de la cultura mediática.",
     analisisFormal: "Parte de un fotograma publicitario preexistente de la película Niágara (1953) transferido mecánicamente mediante serigrafía repetida en serie, eliminando la pincelada personal del artista. Emplea colores planos, estridentes, artificiales y deliberadamente desajustados en el registro (amarillos ácidos, turquesas, fucsias), en contraste —en el díptico— con las impresiones en blanco y negro progresivamente desvanecidas y borrosas de la mitad derecha.",
     iconografia: "Transforma a la estrella de Hollywood en un icono contemporáneo de adoración profana (comparable a los iconos bizantinos sobre fondo dorado) mientras denuncia la deshumanización y mercantilización de la celebridad: la repetición mecánica vacía la tragedia real hasta convertir el rostro en producto de consumo.",
-    trascendencia: "Imagen emblemática del Pop Art y reflexión anticipatoria sobre la cultura visual de masas, la fama y la reproductibilidad técnica.",
+    trascendencia: "Imagen destacada del Pop Art y reflexión anticipatoria sobre la cultura visual de masas, la fama y la reproductibilidad técnica.",
     comparables: ["la_fuente_duchamp", "composicion_1_pollock"]
   },
   {
