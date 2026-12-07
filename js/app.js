@@ -7,6 +7,7 @@ import { ARTWORKS } from "./data/artworks.js";
 import { OFFICIAL_COMPARISONS } from "./data/comparisons.js";
 import { GLOSSARY_TERMS } from "./data/glossary.js";
 import { QUIZ_QUESTIONS } from "./data/tests.js";
+import { SOLVED_EXAMS } from "./data/solved_exams.js";
 
 const state = {
   activeSection: "periodos",
@@ -21,12 +22,13 @@ const state = {
   mistakes: [],
   visualCurrent: null,
   visualStep: 0, // 0=título, 1=autor, 2=estilo
-  quizFilter: "all",
+  quizFilter: "global-20",
   quizIndex: 0,
-  quizPool: [...QUIZ_QUESTIONS],
+  quizPool: [],
   vocabIndex: 0,
   vocabPool: [],
   trainerWorkId: "partenon",
+  activeExamId: SOLVED_EXAMS[0].id,
   modalWorkId: null
 };
 
@@ -317,11 +319,32 @@ function renderSchemas() {
   });
 
   const active = CONCEPTUAL_SCHEMAS.find((s) => s.id === state.activeSchemaId) || CONCEPTUAL_SCHEMAS[0];
+  const colsClass = active.items.length === 3 ? "cols-3" : "cols-4";
   el("schema-stage").innerHTML = `
     <h4>${escapeHtml(active.title)}</h4>
     <p>${escapeHtml(active.description)}</p>
-    <div class="schema-svg-wrap">${active.svg}</div>
+    <div class="schema-photo-grid ${colsClass}">
+      ${active.items.map((item, idx) => `
+        <figure class="schema-photo-card">
+          <div class="schema-photo-frame" data-schema-zoom="${idx}">
+            <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.label + " — " + item.monument)}" loading="lazy" />
+          </div>
+          <figcaption class="schema-photo-caption">
+            <strong>${escapeHtml(item.label)}</strong>
+            <span class="schema-photo-monument">${escapeHtml(item.monument)}</span>
+            <p>${escapeHtml(item.details)}</p>
+          </figcaption>
+        </figure>
+      `).join("")}
+    </div>
   `;
+
+  el("schema-stage").querySelectorAll("[data-schema-zoom]").forEach((frame) => {
+    const item = active.items[Number(frame.dataset.schemaZoom)];
+    if (item && item.image) {
+      frame.addEventListener("click", () => openLightbox(item.image, `${item.label} — ${item.monument}`));
+    }
+  });
 }
 
 // =========================================================
@@ -787,6 +810,7 @@ function renderTestMode() {
   if (state.testMode === "visual") renderVisualTest();
   else if (state.testMode === "quiz") renderStyleQuiz();
   else if (state.testMode === "vocab") renderVocabTest();
+  else if (state.testMode === "exams") renderSolvedExams();
   else renderCommentaryTrainer();
 }
 
@@ -862,27 +886,41 @@ function renderVisualTest() {
   });
 }
 
-// Modalidad 2: Cuestionario tipo test por estilo o global
+// Modalidad 2: Cuestionario tipo test por estilo o global (280 preguntas · 20 por periodo)
+function buildQuizPool(filterId) {
+  if (filterId === "global-20") return shuffle(QUIZ_QUESTIONS).slice(0, 20);
+  if (filterId === "all") return shuffle(QUIZ_QUESTIONS);
+  return shuffle(QUIZ_QUESTIONS.filter((q) => q.periodId === filterId));
+}
+
 function renderStyleQuiz() {
-  const pool = state.quizFilter === "all"
-    ? QUIZ_QUESTIONS
-    : QUIZ_QUESTIONS.filter((q) => q.periodId === state.quizFilter);
+  if (!state.quizPool.length) {
+    state.quizPool = buildQuizPool(state.quizFilter);
+  }
+  const pool = state.quizPool;
 
   if (state.quizIndex >= pool.length) state.quizIndex = 0;
   const q = pool[state.quizIndex];
   const indexedOptions = shuffle(q.options.map((text, idx) => ({ text, isCorrect: idx === q.correctIndex })));
 
-  const periodFilterOptions = `<option value="all">Todos los estilos (examen global · ${QUIZ_QUESTIONS.length} preguntas)</option>` +
-    PERIODS.filter((p) => QUIZ_QUESTIONS.some((qq) => qq.periodId === p.id))
-      .map((p) => `<option value="${p.id}" ${p.id === state.quizFilter ? "selected" : ""}>${escapeHtml(p.name)}</option>`).join("");
+  const periodFilterOptions = `
+    <option value="global-20" ${state.quizFilter === "global-20" ? "selected" : ""}>Simulacro global aleatorio (20 preguntas de todos los estilos)</option>
+    <option value="all" ${state.quizFilter === "all" ? "selected" : ""}>Banco completo (${QUIZ_QUESTIONS.length} preguntas · todos los periodos)</option>
+  ` + PERIODS.map((p) => {
+    const count = QUIZ_QUESTIONS.filter((qq) => qq.periodId === p.id).length;
+    return `<option value="${p.id}" ${p.id === state.quizFilter ? "selected" : ""}>${escapeHtml(p.name)} (${count} preguntas)</option>`;
+  }).join("");
 
   el("test-workspace").innerHTML = `
     <div class="test-controls-row">
-      <div class="filter-field" style="min-width:290px;">
-        <label for="quiz-style-filter">Filtrar cuestionario por periodo</label>
+      <div class="filter-field" style="min-width:300px;flex:1;">
+        <label for="quiz-style-filter">Seleccionar periodo o simulacro global</label>
         <select id="quiz-style-filter">${periodFilterOptions}</select>
       </div>
-      <span style="font-size:0.85rem;color:var(--ink-secondary);">Pregunta ${state.quizIndex + 1} de ${pool.length} · ${escapeHtml(q.styleLabel)}</span>
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+        <span style="font-size:0.85rem;color:var(--ink-secondary);">Pregunta ${state.quizIndex + 1} de ${pool.length} · ${escapeHtml(q.styleLabel)}</span>
+        <button type="button" id="quiz-shuffle-btn" class="text-action">Mezclar preguntas</button>
+      </div>
     </div>
     <h3 class="quiz-question-title">${escapeHtml(q.question)}</h3>
     <div class="quiz-options" id="quiz-options">
@@ -898,6 +936,13 @@ function renderStyleQuiz() {
   el("quiz-style-filter").addEventListener("change", (e) => {
     state.quizFilter = e.target.value;
     state.quizIndex = 0;
+    state.quizPool = buildQuizPool(state.quizFilter);
+    renderStyleQuiz();
+  });
+
+  el("quiz-shuffle-btn").addEventListener("click", () => {
+    state.quizIndex = 0;
+    state.quizPool = buildQuizPool(state.quizFilter);
     renderStyleQuiz();
   });
 
@@ -1057,6 +1102,164 @@ function renderCommentaryTrainer() {
     const box = el("trainer-model-box");
     box.hidden = false;
     box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+}
+
+// Modalidad 5: Modelos completos de exámenes PAU resueltos (Región de Murcia · 10 puntos)
+function renderSolvedExams() {
+  const exam = SOLVED_EXAMS.find((e) => e.id === state.activeExamId) || SOLVED_EXAMS[0];
+  const getWork = (id) => ARTWORKS.find((w) => w.id === id);
+
+  const b1Html = exam.blocks.bloque1.options.map((opt, idx) => {
+    const w = getWork(opt.workId);
+    return `
+      <div class="exam-item-card">
+        <div class="exam-item-head">
+          <span class="exam-tag">${escapeHtml(opt.label)}</span>
+          <h5>${escapeHtml(opt.topicTitle)}</h5>
+        </div>
+        <div class="exam-media-row">
+          ${w && w.image ? `<div class="exam-thumb" data-exam-zoom="${escapeHtml(w.image)}" data-exam-cap="${escapeHtml(w.title + " — " + w.author)}"><img src="${escapeHtml(w.image)}" alt="${escapeHtml(w.title)}" loading="lazy" /></div>` : ""}
+          <p class="exam-prompt">${escapeHtml(opt.prompt)}</p>
+        </div>
+        <button type="button" class="text-action exam-toggle-btn" data-target="sol-b1-${idx}">Mostrar solución modelo</button>
+        <div id="sol-b1-${idx}" class="exam-solution" hidden>
+          <p>${escapeHtml(opt.solution.a)}</p>
+          <p>${escapeHtml(opt.solution.b)}</p>
+          <p style="margin-bottom:0;">${escapeHtml(opt.solution.c)}</p>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  const b2Html = exam.blocks.bloque2.laminas.map((lam, idx) => {
+    const w = getWork(lam.workId);
+    return `
+      <div class="exam-item-card">
+        <div class="exam-item-head">
+          <span class="exam-tag">${escapeHtml(lam.label)}</span>
+          <h5>${w ? escapeHtml(w.title) : "Lámina PAU"}</h5>
+        </div>
+        ${w && w.image ? `<div class="exam-lamina-img" data-exam-zoom="${escapeHtml(w.image)}" data-exam-cap="${escapeHtml(w.title + " — " + w.author)}"><img src="${escapeHtml(w.image)}" alt="${escapeHtml(w.title)}" loading="lazy" /></div>` : ""}
+        <button type="button" class="text-action exam-toggle-btn" data-target="sol-b2-${idx}">Mostrar comentario resuelto</button>
+        <div id="sol-b2-${idx}" class="exam-solution" hidden>
+          <p>${escapeHtml(lam.solution.a)}</p>
+          <p>${escapeHtml(lam.solution.b)}</p>
+          <p style="margin-bottom:0;">${escapeHtml(lam.solution.c)}</p>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  const b3Html = exam.blocks.bloque3.options.map((opt, idx) => {
+    const wl = getWork(opt.leftWorkId);
+    const wr = getWork(opt.rightWorkId);
+    return `
+      <div class="exam-item-card">
+        <div class="exam-item-head">
+          <span class="exam-tag">${escapeHtml(opt.label)}</span>
+          <h5>${escapeHtml(opt.title)}</h5>
+        </div>
+        <div class="exam-pair-grid">
+          ${wl && wl.image ? `<div class="exam-pair-img" data-exam-zoom="${escapeHtml(wl.image)}" data-exam-cap="${escapeHtml(wl.title)}"><img src="${escapeHtml(wl.image)}" alt="${escapeHtml(wl.title)}" loading="lazy" /><span>Obra A</span></div>` : ""}
+          ${wr && wr.image ? `<div class="exam-pair-img" data-exam-zoom="${escapeHtml(wr.image)}" data-exam-cap="${escapeHtml(wr.title)}"><img src="${escapeHtml(wr.image)}" alt="${escapeHtml(wr.title)}" loading="lazy" /><span>Obra B</span></div>` : ""}
+        </div>
+        <button type="button" class="text-action exam-toggle-btn" data-target="sol-b3-${idx}">Mostrar comparativa resuelta</button>
+        <div id="sol-b3-${idx}" class="exam-solution" hidden>
+          <p>${escapeHtml(opt.solution.a)}</p>
+          <p style="margin-bottom:0;">${escapeHtml(opt.solution.b)}</p>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  const b4Html = exam.blocks.bloque4.items.map((it, idx) => `
+    <div class="exam-b4-item">
+      <div class="exam-b4-head">
+        <span class="exam-tag">${it.number}. ${escapeHtml(it.type)}</span>
+      </div>
+      ${it.image ? `<div class="exam-b4-img" data-exam-zoom="${escapeHtml(it.image)}" data-exam-cap="Cuestión ${it.number} · Bloque IV"><img src="${escapeHtml(it.image)}" alt="Imagen cuestión ${it.number}" loading="lazy" /></div>` : ""}
+      <p class="exam-prompt">${escapeHtml(it.prompt)}</p>
+      <button type="button" class="text-action exam-toggle-btn" data-target="sol-b4-${idx}">Mostrar respuesta</button>
+      <div id="sol-b4-${idx}" class="exam-solution" hidden>
+        <p style="margin:0;">${escapeHtml(it.answer)}</p>
+      </div>
+    </div>
+  `).join("");
+
+  el("test-workspace").innerHTML = `
+    <div class="test-controls-row">
+      <div class="segmented-control" id="exam-model-tabs" role="tablist" aria-label="Selector de modelo de examen PAU">
+        ${SOLVED_EXAMS.map((m) => `
+          <button type="button" class="seg-btn ${m.id === exam.id ? "is-active" : ""}" data-exam-id="${m.id}" role="tab" aria-selected="${m.id === exam.id}">
+            ${escapeHtml(m.code)}
+          </button>
+        `).join("")}
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <button type="button" id="exam-show-all" class="btn-primary">Mostrar todas las soluciones</button>
+        <button type="button" id="exam-hide-all" class="text-action">Ocultar soluciones</button>
+      </div>
+    </div>
+
+    <div class="exam-header-box">
+      <h3>${escapeHtml(exam.code)} — ${escapeHtml(exam.title)}</h3>
+      <p>${escapeHtml(exam.subtitle)}</p>
+    </div>
+
+    <section class="exam-block">
+      <h4>${escapeHtml(exam.blocks.bloque1.title)}</h4>
+      <p class="exam-instructions">${escapeHtml(exam.blocks.bloque1.instructions)}</p>
+      <div class="exam-grid-2">${b1Html}</div>
+    </section>
+
+    <section class="exam-block">
+      <h4>${escapeHtml(exam.blocks.bloque2.title)}</h4>
+      <p class="exam-instructions">${escapeHtml(exam.blocks.bloque2.instructions)}</p>
+      <div class="exam-grid-3">${b2Html}</div>
+    </section>
+
+    <section class="exam-block">
+      <h4>${escapeHtml(exam.blocks.bloque3.title)}</h4>
+      <p class="exam-instructions">${escapeHtml(exam.blocks.bloque3.instructions)}</p>
+      <div class="exam-grid-2">${b3Html}</div>
+    </section>
+
+    <section class="exam-block">
+      <h4>${escapeHtml(exam.blocks.bloque4.title)}</h4>
+      <p class="exam-instructions">${escapeHtml(exam.blocks.bloque4.instructions)}</p>
+      <div class="exam-b4-grid">${b4Html}</div>
+    </section>
+  `;
+
+  el("exam-model-tabs").querySelectorAll("[data-exam-id]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.activeExamId = btn.dataset.examId;
+      renderSolvedExams();
+    });
+  });
+
+  el("test-workspace").querySelectorAll(".exam-toggle-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const box = el(btn.dataset.target);
+      if (!box) return;
+      box.hidden = !box.hidden;
+      btn.textContent = box.hidden ? "Mostrar solución" : "Ocultar solución";
+    });
+  });
+
+  el("exam-show-all").addEventListener("click", () => {
+    el("test-workspace").querySelectorAll(".exam-solution").forEach((box) => (box.hidden = false));
+    el("test-workspace").querySelectorAll(".exam-toggle-btn").forEach((btn) => (btn.textContent = "Ocultar solución"));
+  });
+
+  el("exam-hide-all").addEventListener("click", () => {
+    el("test-workspace").querySelectorAll(".exam-solution").forEach((box) => (box.hidden = true));
+    el("test-workspace").querySelectorAll(".exam-toggle-btn").forEach((btn) => (btn.textContent = "Mostrar solución"));
+  });
+
+  el("test-workspace").querySelectorAll("[data-exam-zoom]").forEach((box) => {
+    box.addEventListener("click", () => openLightbox(box.dataset.examZoom, box.dataset.examCap || "Lámina PAU"));
   });
 }
 

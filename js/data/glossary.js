@@ -11,7 +11,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Cabecera semicircular o poligonal que remata el testero de la nave principal de una iglesia, cubierta habitualmente por una bóveda de cuarto de esfera o cascarón.",
     example: "Ábside central de San Clemente de Tahüll (siglo XII).",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><path d="M25,22 L110,22 A23,23 0 0 1 110,68 L25,68 Z" fill="#FFFFFF" stroke="#111315" stroke-width="1.6"/><path d="M110,22 A23,23 0 0 1 110,68 Z" fill="rgba(27,59,90,0.16)" stroke="#1B3B5A" stroke-width="1.8"/><text x="115" y="49" font-size="9.5" fill="#1B3B5A" font-weight="600">Ábside</text></svg>`
+    diagram: null
   },
   {
     term: "Alfiz",
@@ -19,7 +19,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Moldura o marco rectangular que encuadra y envuelve la rosca exterior de un arco, muy característico de la arquitectura hispanomusulmana.",
     example: "Portada del mihrab de la Mezquita de Córdoba.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><rect x="48" y="14" width="84" height="66" fill="none" stroke="#1B3B5A" stroke-width="2.2"/><path d="M64,80 L64,54 A26,26 0 1 1 116,54 L116,80" fill="none" stroke="#111315" stroke-width="1.6"/><text x="137" y="24" font-size="9" fill="#1B3B5A" font-weight="600">Alfiz</text></svg>`
+    diagram: null
   },
   {
     term: "Almohadillado",
@@ -27,7 +27,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Paramento constituido por sillares cuyas juntas o uniones aparecen rehundidas o biseladas, haciendo que cada bloque destaque en relieve.",
     example: "Palacio Medici-Riccardi (Florencia) y arquitectura civil del Quattrocento.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><g fill="#FFFFFF" stroke="#111315" stroke-width="1.4"><rect x="20" y="16" width="44" height="24" rx="2"/><rect x="68" y="16" width="44" height="24" rx="2"/><rect x="116" y="16" width="44" height="24" rx="2"/><rect x="42" y="44" width="46" height="24" rx="2"/><rect x="92" y="44" width="46" height="24" rx="2"/></g></svg>`
+    diagram: null
   },
   {
     term: "Arco apuntado (u ojival)",
@@ -35,7 +35,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Arco compuesto por dos segmentos de curva que se cortan formando un ángulo o vértice en la clave, elemento estructural definitorio de la arquitectura gótica por dirigir los empujes más verticalmente.",
     example: "Arquerías y bóvedas de la Catedral de Amiens.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><path d="M52,82 L52,52 Q56,22 90,12 Q124,22 128,52 L128,82" fill="none" stroke="#1B3B5A" stroke-width="2.4"/><circle cx="90" cy="12" r="2.5" fill="#111315"/></svg>`
+    diagram: null
   },
   {
     term: "Arco de herradura",
@@ -43,7 +43,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Arco cuyo trazado sobrepasa la semicircunferencia y cuyo perfil se cierra hacia el interior por debajo de la línea de impostas, propio del arte visigodo e hispanomusulmán.",
     example: "Sala de oración (haram) de la Mezquita de Córdoba.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><path d="M62,82 L62,56 A30,30 0 1 1 118,56 L118,82" fill="none" stroke="#1B3B5A" stroke-width="2.4"/><line x1="48" y1="42" x2="132" y2="42" stroke="#868E96" stroke-dasharray="3 3"/></svg>`
+    diagram: null
   },
   {
     term: "Arco de medio punto",
@@ -51,7 +51,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Arco de directriz semicircular uniforme generado por una curva de 180 grados con un único centro en la línea de arranque, característico del arte romano, románico y renacentista.",
     example: "Acueducto de Segovia y arcadas del Coliseo de Roma.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><path d="M50,82 L50,52 A40,40 0 0 1 130,52 L130,82" fill="none" stroke="#1B3B5A" stroke-width="2.4"/><line x1="40" y1="52" x2="140" y2="52" stroke="#868E96" stroke-dasharray="3 3"/></svg>`
+    diagram: null
   },
   {
     term: "Arco fajón (o perpiaño)",
@@ -91,7 +91,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Cada una de las molduras o bandas concéntricas de dovelas que decoran y definen el abocinado de una portada monumental románica o gótica.",
     example: "Portada central de la Catedral de Amiens y Puerta del Sarmental de Burgos.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><path d="M40,82 A50,50 0 0 1 140,82" fill="none" stroke="#1B3B5A" stroke-width="2"/><path d="M52,82 A38,38 0 0 1 128,82" fill="none" stroke="#1B3B5A" stroke-width="1.6"/><path d="M64,82 A26,26 0 0 1 116,82" fill="none" stroke="#111315" stroke-width="1.4"/></svg>`
+    diagram: null
   },
   {
     term: "Ataurique",
@@ -115,7 +115,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Cubierta continua de superficie semicilíndrica generada por la proyección longitudinal y rectilínea de un arco de medio punto sobre muros o arcos paralelos.",
     example: "Nave central de iglesias románicas y arquitectura romana monumental.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><path d="M35,76 L35,48 A32,32 0 0 1 99,48 L99,76" fill="none" stroke="#111315" stroke-width="1.8"/><path d="M81,64 L81,36 A32,32 0 0 1 145,36 L145,64" fill="none" stroke="#1B3B5A" stroke-width="1.5" stroke-dasharray="3 2"/><line x1="67" y1="16" x2="113" y2="4" stroke="#111315" stroke-width="1.2"/><line x1="99" y1="48" x2="145" y2="36" stroke="#111315" stroke-width="1.2"/></svg>`
+    diagram: null
   },
   {
     term: "Bóveda de crucería",
@@ -123,7 +123,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Bóveda formada por el cruce diagonal de arcos o nervios que concentran las cargas estructurales en pilares o soportes aislados, característica de la arquitectura gótica.",
     example: "Bóveda cuatripartita de la nave central de la Catedral de Amiens.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><rect x="45" y="14" width="90" height="62" fill="#FFFFFF" stroke="#111315" stroke-width="1.4"/><line x1="45" y1="14" x2="135" y2="76" stroke="#1B3B5A" stroke-width="2"/><line x1="135" y1="14" x2="45" y2="76" stroke="#1B3B5A" stroke-width="2"/><circle cx="90" cy="45" r="4" fill="#1B3B5A"/></svg>`
+    diagram: null
   },
   {
     term: "Cariátide",
@@ -187,7 +187,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Bóveda semiesférica o poligonal que cubre un espacio de planta cuadrada, circular u octogonal; suele elevarse sobre un cuerpo de luces (tambor), conformar una semiesfera (casquete) y rematarse con un templete superior calado (linterna).",
     example: "Cúpula de Santa María de las Flores en Florencia (Brunelleschi) y Panteón de Roma.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><rect x="82" y="10" width="16" height="10" fill="#FFFFFF" stroke="#1B3B5A" stroke-width="1.3"/><path d="M46,56 Q46,20 90,20 Q134,20 134,56 Z" fill="rgba(27,59,90,0.12)" stroke="#111315" stroke-width="1.8"/><rect x="46" y="56" width="88" height="22" fill="#FFFFFF" stroke="#111315" stroke-width="1.4"/><text x="90" y="70" text-anchor="middle" font-size="9" fill="#4B525A">Tambor</text></svg>`
+    diagram: null
   },
   {
     term: "Entablamento",
@@ -243,7 +243,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Cada uno de los cuatro triángulos esféricos invertidos que permiten pasar estructuralmente de una planta cuadrada inferior a una base circular superior sobre la que asentar una cúpula.",
     example: "Gran cúpula de Santa Sofía de Constantinopla.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><rect x="48" y="14" width="84" height="62" fill="#FFFFFF" stroke="#111315" stroke-width="1.4"/><circle cx="90" cy="45" r="30" fill="#F8F9FA" stroke="#1B3B5A" stroke-width="1.8"/><path d="M48,14 L70,14 A30,30 0 0 0 48,36 Z" fill="rgba(27,59,90,0.22)"/><path d="M132,14 L110,14 A30,30 0 0 1 132,36 Z" fill="rgba(27,59,90,0.22)"/></svg>`
+    diagram: null
   },
   {
     term: "Pilastra",
@@ -309,7 +309,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Disposición armónica y opuesta de las partes del cuerpo humano en la que el peso recae sobre una pierna tensa mientras la otra queda libre y flexionada, generando inclinación compensada de caderas y hombros.",
     example: "Doríforo de Policleto, Augusto de Prima Porta y David de Donatello y Miguel Ángel.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><line x1="90" y1="10" x2="90" y2="82" stroke="#CED4DA" stroke-dasharray="3 3"/><line x1="66" y1="26" x2="114" y2="34" stroke="#1B3B5A" stroke-width="2.2"/><line x1="68" y1="56" x2="112" y2="48" stroke="#1B3B5A" stroke-width="2.2"/><path d="M90,18 Q96,38 86,52 L82,78 M92,51 L104,76" fill="none" stroke="#111315" stroke-width="1.8"/><text x="122" y="34" font-size="8.5" fill="#4B525A">Hombros</text><text x="120" y="54" font-size="8.5" fill="#4B525A">Caderas</text></svg>`
+    diagram: null
   },
   {
     term: "Encarnación",
@@ -423,7 +423,7 @@ const RAW_GLOSSARY_TERMS = [
     pauOfficial: true,
     definition: "Sistema geométrico codificado en el Quattrocento en el que todas las líneas ortogonales paralelas convergen en un punto de fuga situado sobre la línea del horizonte, reduciendo proporcionalmente las figuras con la distancia.",
     example: "El tributo de la moneda de Masaccio y La última cena de Leonardo da Vinci.",
-    diagram: `<svg viewBox="0 0 180 90" xmlns="http://www.w3.org/2000/svg"><rect width="180" height="90" fill="#F8F9FA"/><line x1="12" y1="42" x2="168" y2="42" stroke="#868E96" stroke-dasharray="3 3"/><line x1="12" y1="12" x2="90" y2="42" stroke="#1B3B5A" stroke-width="1.2"/><line x1="168" y1="12" x2="90" y2="42" stroke="#1B3B5A" stroke-width="1.2"/><line x1="12" y1="82" x2="90" y2="42" stroke="#1B3B5A" stroke-width="1.2"/><line x1="168" y1="82" x2="90" y2="42" stroke="#1B3B5A" stroke-width="1.2"/><circle cx="90" cy="42" r="3.5" fill="#111315"/></svg>`
+    diagram: null
   },
   {
     term: "Tenebrismo",

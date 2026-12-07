@@ -1,0 +1,108 @@
+{
+  "catalog": {
+    "imafronte_murcia": {
+      "key": "imafronte_murcia",
+      "title": "File:Imafronte de la Catedral de Murcia.jpg",
+      "credit": "Hetemacaba (CC0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Imafronte_de_la_Catedral_de_Murcia.jpg",
+      "date": "11 October",
+      "w": 1984,
+      "h": 2976
+    },
+    "partenon": {
+      "key": "partenon",
+      "title": "File:The Parthenon in Athens.jpg",
+      "credit": "Steve Swayne (CC BY 2.0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+      "date": "1978-08-26",
+      "w": 1144,
+      "h": 804
+    },
+    "teatro_cartagena": {
+      "title": "File:Teatro romano de Cartagena, España, 2022-07-16, DD 05.jpg",
+      "credit": "Diego Delso (CC BY-SA 4.0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Teatro_romano_de_Cartagena,_Espa%C3%B1a,_2022-07-16,_DD_05.jpg",
+      "w": 7921,
+      "h": 5281
+    },
+    "doriforo": {
+      "title": "File:Doryphoros MAN Napoli Inv6011-2.jpg",
+      "credit": "derivative work: tetraktys (talk) (CC BY 2.5) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Doryphoros_MAN_Napoli_Inv6011-2.jpg",
+      "w": 807,
+      "h": 1500
+    },
+    "coliseo": {
+      "title": "File:Colosseo 2008.jpg",
+      "credit": "Alessandroferri (CC BY-SA 4.0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Colosseo_2008.jpg",
+      "w": 1728,
+      "h": 1152
+    },
+    "mezquita_cordoba": {
+      "title": "File:Mosque Cordoba.jpg",
+      "credit": "Timor Espallargas (CC BY-SA 2.5) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Mosque_Cordoba.jpg",
+      "w": 2592,
+      "h": 1944
+    },
+    "patio_leones": {
+      "title": "File:Granada - Alhambra, Palacio de los Leones, Fuente del patio 1.jpg",
+      "credit": "Zarateman (CC0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Granada_-_Alhambra,_Palacio_de_los_Leones,_Fuente_del_patio_1.jpg",
+      "w": 1280,
+      "h": 960
+    },
+    "santa_maria_naranco": {
+      "title": "File:Santa María del Naranco 01.jpg",
+      "credit": "Yildori (CC BY-SA 3.0 es) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Naranco_01.jpg",
+      "w": 1200,
+      "h": 803
+    }
+  },
+  "schemas": {
+    "orden_dorico": {
+      "title": "File:Hephaistos temple 2006.jpg",
+      "credit": "Tommi Nikkilä (CC BY-SA 3.0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Hephaistos_temple_2006.jpg",
+      "w": 2048,
+      "h": 1536
+    },
+    "orden_jonico": {
+      "title": "File:Medieval architecture, its origins and development, with lists of monuments and bibliographies (1912) (14784003215).jpg",
+      "credit": "Internet Archive Book Images (No restrictions) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Medieval_architecture,_its_origins_and_development,_with_lists_of_monuments_and_bibliographies_(1912)_(14784003215).jpg",
+      "w": 2815,
+      "h": 1991
+    },
+    "orden_corintio": {
+      "title": "File:Temple Of Olympian Zeus - Olympieion (retouched).jpg",
+      "credit": "No machine-readable author provided. Chrisfl assumed (based on copyright claims).\n\nRetouched by AM (CC BY-SA 2.5) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_Of_Olympian_Zeus_-_Olympieion_(retouched).jpg",
+      "w": 3167,
+      "h": 2279
+    },
+    "planta_templo_griego": {
+      "title": "File:Acropolis From the top.jpg",
+      "credit": "Sfetkos (CC BY-SA 4.0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Acropolis_From_the_top.jpg",
+      "w": 1923,
+      "h": 1442
+    },
+    "planta_centralizada": {
+      "title": "File:Dome of Pantheon (Rome).jpg",
+      "credit": "Livioandronico2013 (CC BY-SA 4.0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Dome_of_Pantheon_(Rome).jpg",
+      "w": 5970,
+      "h": 3954
+    },
+    "planta_cruz_latina": {
+      "title": "File:Münster, LVM Versicherung -- 2014 -- 8218.jpg",
+      "credit": "Dietmar Rabich (CC BY-SA 4.0) · Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:M%C3%BCnster,_LVM_Versicherung_--_2014_--_8218.jpg",
+      "w": 5107,
+      "h": 3405
+    }
+  }
+}

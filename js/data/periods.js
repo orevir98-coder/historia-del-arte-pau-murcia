@@ -1,4 +1,4 @@
-// Recorrido cronológico y estilístico completo (14 bloques) + esquemas conceptuales interactivos en SVG
+// Recorrido cronológico y estilístico completo (14 bloques) + galerías visuales comparativas con fotografías reales
 // Ortotipografía estricta: sentence case y minúscula tras dos puntos salvo nombre propio
 
 export const PERIODS = [
@@ -302,251 +302,113 @@ export const CONCEPTUAL_SCHEMAS = [
   {
     id: "ordenes-clasicos",
     title: "Órdenes clásicos arquitectónicos: dórico, jónico y corintio",
-    description: "Comparación estructural de basamento, fuste, capitel y entablamento en la arquitectura griega y romana.",
-    svg: `<svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema comparativo de los órdenes dórico, jónico y corintio">
-      <rect width="820" height="340" fill="#F8F9FA"/>
-      <!-- Dórico -->
-      <g transform="translate(55,24)">
-        <text x="90" y="18" text-anchor="middle" font-size="14" font-weight="600" fill="#111315">Orden dórico</text>
-        <!-- Entablamento -->
-        <rect x="20" y="34" width="140" height="14" fill="#E9ECEF" stroke="#111315" stroke-width="1.3"/>
-        <rect x="24" y="48" width="132" height="24" fill="#FFFFFF" stroke="#111315" stroke-width="1.3"/>
-        <!-- Triglifos y metopas -->
-        <rect x="30" y="48" width="16" height="24" fill="#DEE2E6" stroke="#111315" stroke-width="1"/>
-        <line x1="35" y1="48" x2="35" y2="72" stroke="#111315" stroke-width="0.9"/>
-        <line x1="41" y1="48" x2="41" y2="72" stroke="#111315" stroke-width="0.9"/>
-        <rect x="82" y="48" width="16" height="24" fill="#DEE2E6" stroke="#111315" stroke-width="1"/>
-        <line x1="87" y1="48" x2="87" y2="72" stroke="#111315" stroke-width="0.9"/>
-        <line x1="93" y1="48" x2="93" y2="72" stroke="#111315" stroke-width="0.9"/>
-        <rect x="134" y="48" width="16" height="24" fill="#DEE2E6" stroke="#111315" stroke-width="1"/>
-        <line x1="139" y1="48" x2="139" y2="72" stroke="#111315" stroke-width="0.9"/>
-        <line x1="145" y1="48" x2="145" y2="72" stroke="#111315" stroke-width="0.9"/>
-        <rect x="24" y="72" width="132" height="18" fill="#F1F3F5" stroke="#111315" stroke-width="1.3"/>
-        <!-- Capitel: ábaco + equino -->
-        <rect x="52" y="90" width="76" height="11" fill="#FFFFFF" stroke="#111315" stroke-width="1.3"/>
-        <polygon points="56,101 124,101 114,116 66,116" fill="#E9ECEF" stroke="#111315" stroke-width="1.3"/>
-        <!-- Fuste sin basa, arista viva -->
-        <polygon points="66,116 114,116 120,256 60,256" fill="#FFFFFF" stroke="#111315" stroke-width="1.3"/>
-        <line x1="76" y1="116" x2="72" y2="256" stroke="#868E96" stroke-width="0.9"/>
-        <line x1="90" y1="116" x2="90" y2="256" stroke="#868E96" stroke-width="0.9"/>
-        <line x1="104" y1="116" x2="108" y2="256" stroke="#868E96" stroke-width="0.9"/>
-        <!-- Estilóbato y estereóbato -->
-        <rect x="24" y="256" width="132" height="12" fill="#DEE2E6" stroke="#111315" stroke-width="1.2"/>
-        <rect x="14" y="268" width="152" height="12" fill="#E9ECEF" stroke="#111315" stroke-width="1.2"/>
-        <text x="90" y="299" text-anchor="middle" font-size="11" fill="#4B525A">Sin basa · equino y ábaco · triglifos</text>
-      </g>
-      <!-- Jónico -->
-      <g transform="translate(315,24)">
-        <text x="90" y="18" text-anchor="middle" font-size="14" font-weight="600" fill="#111315">Orden jónico</text>
-        <rect x="20" y="34" width="140" height="14" fill="#E9ECEF" stroke="#111315" stroke-width="1.3"/>
-        <rect x="24" y="48" width="132" height="22" fill="#FFFFFF" stroke="#111315" stroke-width="1.3"/>
-        <text x="90" y="63" text-anchor="middle" font-size="10" fill="#4B525A">Friso corrido</text>
-        <!-- Arquitrabe en 3 platabandas -->
-        <rect x="24" y="70" width="132" height="7" fill="#F1F3F5" stroke="#111315" stroke-width="1"/>
-        <rect x="26" y="77" width="128" height="6" fill="#F1F3F5" stroke="#111315" stroke-width="1"/>
-        <rect x="28" y="83" width="124" height="6" fill="#F1F3F5" stroke="#111315" stroke-width="1"/>
-        <!-- Capitel con volutas -->
-        <rect x="52" y="89" width="76" height="8" fill="#FFFFFF" stroke="#111315" stroke-width="1.2"/>
-        <circle cx="58" cy="106" r="12" fill="#E9ECEF" stroke="#111315" stroke-width="1.3"/>
-        <circle cx="58" cy="106" r="5" fill="none" stroke="#111315" stroke-width="1.1"/>
-        <circle cx="122" cy="106" r="12" fill="#E9ECEF" stroke="#111315" stroke-width="1.3"/>
-        <circle cx="122" cy="106" r="5" fill="none" stroke="#111315" stroke-width="1.1"/>
-        <rect x="66" y="97" width="48" height="16" fill="#FFFFFF" stroke="#111315" stroke-width="1.2"/>
-        <!-- Fuste más esbelto -->
-        <rect x="69" y="113" width="42" height="125" fill="#FFFFFF" stroke="#111315" stroke-width="1.3"/>
-        <line x1="78" y1="113" x2="78" y2="238" stroke="#868E96" stroke-width="0.9"/>
-        <line x1="90" y1="113" x2="90" y2="238" stroke="#868E96" stroke-width="0.9"/>
-        <line x1="102" y1="113" x2="102" y2="238" stroke="#868E96" stroke-width="0.9"/>
-        <!-- Basa ática -->
-        <rect x="58" y="238" width="64" height="6" rx="3" fill="#E9ECEF" stroke="#111315" stroke-width="1.1"/>
-        <rect x="62" y="244" width="56" height="5" fill="#FFFFFF" stroke="#111315" stroke-width="1.1"/>
-        <rect x="54" y="249" width="72" height="7" rx="3" fill="#E9ECEF" stroke="#111315" stroke-width="1.1"/>
-        <rect x="24" y="256" width="132" height="12" fill="#DEE2E6" stroke="#111315" stroke-width="1.2"/>
-        <rect x="14" y="268" width="152" height="12" fill="#E9ECEF" stroke="#111315" stroke-width="1.2"/>
-        <text x="90" y="299" text-anchor="middle" font-size="11" fill="#4B525A">Basa ática · volutas · arquitrabe tripartito</text>
-      </g>
-      <!-- Corintio -->
-      <g transform="translate(575,24)">
-        <text x="90" y="18" text-anchor="middle" font-size="14" font-weight="600" fill="#111315">Orden corintio</text>
-        <rect x="20" y="34" width="140" height="14" fill="#E9ECEF" stroke="#111315" stroke-width="1.3"/>
-        <rect x="24" y="48" width="132" height="22" fill="#FFFFFF" stroke="#111315" stroke-width="1.3"/>
-        <text x="90" y="63" text-anchor="middle" font-size="10" fill="#4B525A">Friso decorado</text>
-        <rect x="24" y="70" width="132" height="7" fill="#F1F3F5" stroke="#111315" stroke-width="1"/>
-        <rect x="26" y="77" width="128" height="6" fill="#F1F3F5" stroke="#111315" stroke-width="1"/>
-        <rect x="28" y="83" width="124" height="6" fill="#F1F3F5" stroke="#111315" stroke-width="1"/>
-        <!-- Capitel acanto -->
-        <rect x="54" y="89" width="72" height="7" fill="#FFFFFF" stroke="#111315" stroke-width="1.2"/>
-        <polygon points="58,96 122,96 112,126 68,126" fill="#E9ECEF" stroke="#111315" stroke-width="1.3"/>
-        <path d="M68,126 Q75,104 82,126 M82,126 Q90,100 98,126 M98,126 Q105,104 112,126" fill="none" stroke="#1B3B5A" stroke-width="1.3"/>
-        <circle cx="62" cy="100" r="4" fill="none" stroke="#111315" stroke-width="1"/>
-        <circle cx="118" cy="100" r="4" fill="none" stroke="#111315" stroke-width="1"/>
-        <!-- Fuste muy esbelto -->
-        <rect x="71" y="126" width="38" height="112" fill="#FFFFFF" stroke="#111315" stroke-width="1.3"/>
-        <line x1="80" y1="126" x2="80" y2="238" stroke="#868E96" stroke-width="0.9"/>
-        <line x1="90" y1="126" x2="90" y2="238" stroke="#868E96" stroke-width="0.9"/>
-        <line x1="100" y1="126" x2="100" y2="238" stroke="#868E96" stroke-width="0.9"/>
-        <!-- Basa con plinto -->
-        <rect x="58" y="238" width="64" height="6" rx="3" fill="#E9ECEF" stroke="#111315" stroke-width="1.1"/>
-        <rect x="54" y="244" width="72" height="12" fill="#FFFFFF" stroke="#111315" stroke-width="1.2"/>
-        <rect x="24" y="256" width="132" height="12" fill="#DEE2E6" stroke="#111315" stroke-width="1.2"/>
-        <rect x="14" y="268" width="152" height="12" fill="#E9ECEF" stroke="#111315" stroke-width="1.2"/>
-        <text x="90" y="299" text-anchor="middle" font-size="11" fill="#4B525A">Hojas de acanto · caulículos · plinto</text>
-      </g>
-    </svg>`
+    description: "Comparación directa sobre monumentos griegos reales de basamento, fuste, capitel y entablamento en la arquitectura clásica.",
+    items: [
+      {
+        label: "Orden dórico",
+        monument: "Templo de Hefesto, Atenas (siglo V a. C.)",
+        image: "assets/esquemas/orden_dorico.jpg",
+        details: "Columna sin basa apoyada directamente sobre el estilóbato, fuste robusto acanalado en arista viva con éntasis, capitel geométrico de collarino, equino y ábaco, arquitrabe liso y friso dividido en triglifos y metopas."
+      },
+      {
+        label: "Orden jónico",
+        monument: "Templo de Atenea Niké, Acrópolis de Atenas (427–424 a. C.)",
+        image: "assets/esquemas/orden_jonico.jpg",
+        details: "Columna más esbelta con basa ática moldurada (toros y escocia), fuste acanalado en arista roma, capitel coronado por dos volutas en espiral, arquitrabe escalonado en tres platabandas y friso continuo esculpido."
+      },
+      {
+        label: "Orden corintio",
+        monument: "Templo de Zeus Olímpico (Olimpeion), Atenas",
+        image: "assets/esquemas/orden_corintio.jpg",
+        details: "El orden más esbelto y suntuoso: basa sobre plinto, fuste muy estilizado y capitel en forma de campana revestido por doble fila de hojas de acanto y pequeños caulículos angulares, muy difundido en el helenismo y Roma."
+      }
+    ]
   },
   {
     id: "plantas-historicas",
-    title: "Evolución de plantas arquitectónicas: templo griego, mezquita, románico y gótico",
-    description: "Síntesis comparada de la organización espacial, los recorridos litúrgicos y el sistema de soportes desde la Antigüedad hasta la catedral gótica.",
-    svg: `<svg viewBox="0 0 820 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Evolución de plantas arquitectónicas históricas">
-      <rect width="820" height="300" fill="#F8F9FA"/>
-      <!-- 1. Templo griego -->
-      <g transform="translate(22,22)">
-        <text x="85" y="16" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111315">Templo períptero</text>
-        <rect x="18" y="34" width="134" height="196" fill="#FFFFFF" stroke="#111315" stroke-width="1.4"/>
-        <rect x="38" y="60" width="94" height="144" fill="#F1F3F5" stroke="#111315" stroke-width="1.3"/>
-        <line x1="38" y1="88" x2="132" y2="88" stroke="#111315" stroke-width="1.2"/>
-        <line x1="38" y1="176" x2="132" y2="176" stroke="#111315" stroke-width="1.2"/>
-        <text x="85" y="77" text-anchor="middle" font-size="9.5" fill="#4B525A">Pronaos</text>
-        <text x="85" y="136" text-anchor="middle" font-size="10" font-weight="600" fill="#1B3B5A">Naos / Cella</text>
-        <text x="85" y="194" text-anchor="middle" font-size="9.5" fill="#4B525A">Opistodomo</text>
-        <!-- Columnas peristilo -->
-        <g fill="#111315">
-          <circle cx="26" cy="42" r="2.5"/><circle cx="55" cy="42" r="2.5"/><circle cx="85" cy="42" r="2.5"/><circle cx="115" cy="42" r="2.5"/><circle cx="144" cy="42" r="2.5"/>
-          <circle cx="26" cy="222" r="2.5"/><circle cx="55" cy="222" r="2.5"/><circle cx="85" cy="222" r="2.5"/><circle cx="115" cy="222" r="2.5"/><circle cx="144" cy="222" r="2.5"/>
-          <circle cx="26" cy="86" r="2.5"/><circle cx="26" cy="132" r="2.5"/><circle cx="26" cy="178" r="2.5"/>
-          <circle cx="144" cy="86" r="2.5"/><circle cx="144" cy="132" r="2.5"/><circle cx="144" cy="178" r="2.5"/>
-        </g>
-        <text x="85" y="252" text-anchor="middle" font-size="10.5" fill="#4B525A">Orden arquitrabado</text>
-      </g>
-      <!-- 2. Mezquita hipóstila -->
-      <g transform="translate(220,22)">
-        <text x="85" y="16" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111315">Mezquita hipóstila</text>
-        <rect x="18" y="34" width="134" height="196" fill="#FFFFFF" stroke="#111315" stroke-width="1.4"/>
-        <rect x="32" y="44" width="106" height="62" fill="#E9ECEF" stroke="#4B525A" stroke-width="1"/>
-        <circle cx="85" cy="75" r="9" fill="#FFFFFF" stroke="#1B3B5A" stroke-width="1.2"/>
-        <text x="85" y="60" text-anchor="middle" font-size="9.5" fill="#4B525A">Sahn (patio)</text>
-        <line x1="18" y1="114" x2="152" y2="114" stroke="#111315" stroke-width="1.4"/>
-        <text x="85" y="168" text-anchor="middle" font-size="10" font-weight="600" fill="#1B3B5A">Haram (naves)</text>
-        <g fill="#4B525A">
-          <circle cx="42" cy="132" r="2.2"/><circle cx="64" cy="132" r="2.2"/><circle cx="85" cy="132" r="2.2"/><circle cx="106" cy="132" r="2.2"/><circle cx="128" cy="132" r="2.2"/>
-          <circle cx="42" cy="150" r="2.2"/><circle cx="64" cy="150" r="2.2"/><circle cx="85" cy="150" r="2.2"/><circle cx="106" cy="150" r="2.2"/><circle cx="128" cy="150" r="2.2"/>
-          <circle cx="42" cy="192" r="2.2"/><circle cx="64" cy="192" r="2.2"/><circle cx="85" cy="192" r="2.2"/><circle cx="106" cy="192" r="2.2"/><circle cx="128" cy="192" r="2.2"/>
-        </g>
-        <path d="M77,230 L77,220 L93,220 L93,230" fill="#1B3B5A"/>
-        <text x="85" y="216" text-anchor="middle" font-size="9" fill="#111315">Qibla y mihrab</text>
-        <text x="85" y="252" text-anchor="middle" font-size="10.5" fill="#4B525A">Espacio horizontal continuo</text>
-      </g>
-      <!-- 3. Iglesia románica -->
-      <g transform="translate(418,22)">
-        <text x="85" y="16" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111315">Iglesia románica</text>
-        <path d="M55,228 L55,112 L22,112 L22,74 L55,74 A30,30 0 0 1 115,74 L148,74 L148,112 L115,112 L115,228 Z" fill="#FFFFFF" stroke="#111315" stroke-width="2.4"/>
-        <line x1="72" y1="112" x2="72" y2="228" stroke="#868E96" stroke-dasharray="4 3"/>
-        <line x1="98" y1="112" x2="98" y2="228" stroke="#868E96" stroke-dasharray="4 3"/>
-        <rect x="68" y="74" width="34" height="38" fill="#E9ECEF" stroke="#1B3B5A" stroke-width="1"/>
-        <text x="85" y="96" text-anchor="middle" font-size="8.8" fill="#1B3B5A">Crucero</text>
-        <text x="85" y="60" text-anchor="middle" font-size="9" fill="#4B525A">Ábside</text>
-        <text x="85" y="170" text-anchor="middle" font-size="9.5" fill="#4B525A">3 naves</text>
-        <text x="85" y="252" text-anchor="middle" font-size="10.5" fill="#4B525A">Muro grueso y contrafuertes</text>
-      </g>
-      <!-- 4. Catedral gótica -->
-      <g transform="translate(616,22)">
-        <text x="85" y="16" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111315">Catedral gótica</text>
-        <path d="M48,228 L48,124 L20,124 L20,86 L48,86 C48,44 122,44 122,86 L150,86 L150,124 L122,124 L122,228 Z" fill="#FFFFFF" stroke="#1B3B5A" stroke-width="1.4"/>
-        <!-- Girola y capillas radiales -->
-        <path d="M62,86 C62,58 108,58 108,86" fill="none" stroke="#868E96" stroke-width="1"/>
-        <!-- Crucería en la nave central -->
-        <g stroke="#ADB5BD" stroke-width="0.9">
-          <line x1="68" y1="124" x2="102" y2="156"/><line x1="102" y1="124" x2="68" y2="156"/>
-          <line x1="68" y1="156" x2="102" y2="188"/><line x1="102" y1="156" x2="68" y2="188"/>
-          <line x1="68" y1="188" x2="102" y2="220"/><line x1="102" y1="188" x2="68" y2="220"/>
-        </g>
-        <!-- Contrafuertes exentos -->
-        <g fill="#111315">
-          <rect x="38" y="138" width="6" height="8"/><rect x="38" y="170" width="6" height="8"/><rect x="38" y="202" width="6" height="8"/>
-          <rect x="126" y="138" width="6" height="8"/><rect x="126" y="170" width="6" height="8"/><rect x="126" y="202" width="6" height="8"/>
-        </g>
-        <text x="85" y="75" text-anchor="middle" font-size="8.8" fill="#1B3B5A">Girola</text>
-        <text x="85" y="252" text-anchor="middle" font-size="10.5" fill="#4B525A">Crucería, arbotantes y luz</text>
-      </g>
-    </svg>`
+    title: "Evolución de plantas arquitectónicas: templo, mezquita, planta centralizada y catedral",
+    description: "Lectura espacial comparada mediante vistas aéreas e interiores reales desde el templo clásico hasta la catedral gótica.",
+    items: [
+      {
+        label: "Templo griego períptero",
+        monument: "Acrópolis de Atenas: Partenón y Erecteion (vista aérea)",
+        image: "assets/esquemas/planta_templo_griego.jpg",
+        details: "Planta rectangular rodeada de peristilo exterior sobre crepidoma, con pronaos, naos o cella (morada de la estatua divina) y opistodomo; sistema estrictamente arquitrabado pensado para ser contemplado desde el exterior."
+      },
+      {
+        label: "Planta centralizada romana",
+        monument: "Cúpula y óculo de la rotonda del Panteón de Roma (118–125 d. C.)",
+        image: "assets/esquemas/planta_centralizada.jpg",
+        details: "Espacio circular unitario cubierto por una gran cúpula semiesférica de 43,30 metros de hormigón aligerado con casetones y óculo cenital, precedente de los martyria paleocristianos, las iglesias bizantinas y las rotondas renacentistas."
+      },
+      {
+        label: "Mezquita hipóstila islámica",
+        monument: "Mezquita de Córdoba: patio (sahn), alminar y sala de oración (vista aérea)",
+        image: "assets/esquemas/planta_mezquita.jpg",
+        details: "Recinto rectangular cerrado que articula un patio descubierto porticado (sahn) y una gran sala hipóstila horizontal de naves columnadas (haram) orientada hacia el muro de la qibla y el nicho del mihrab."
+      },
+      {
+        label: "Catedral de planta de cruz latina",
+        monument: "Catedral de Chartres: fachada en H, nave, transepto y cabecera (vista aérea)",
+        image: "assets/esquemas/planta_cruz_latina.jpg",
+        details: "Eje longitudinal procesional cruzado por un transepto saliente y rematado en cabecera con girola y capillas radiales; evoluciona desde la solidez muraria románica hacia la elevación luminosa gótica con arbotantes."
+      }
+    ]
   },
   {
     id: "sistemas-constructivos",
     title: "Sistemas constructivos: tipos de arcos y transmisión de empujes",
-    description: "Diferenciación geométrica y estructural entre los cuatro arcos fundamentales del temario PAU y el contrarresto mediante arbotantes.",
-    svg: `<svg viewBox="0 0 820 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema de tipos de arcos históricos">
-      <rect width="820" height="270" fill="#F8F9FA"/>
-      <!-- Arco de medio punto -->
-      <g transform="translate(30,28)">
-        <text x="85" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="#111315">Arco de medio punto</text>
-        <path d="M35,190 L35,115 A50,50 0 0 1 135,115 L135,190" fill="none" stroke="#111315" stroke-width="2.5"/>
-        <line x1="25" y1="115" x2="145" y2="115" stroke="#1B3B5A" stroke-dasharray="4 3"/>
-        <circle cx="85" cy="115" r="3" fill="#1B3B5A"/>
-        <text x="85" y="212" text-anchor="middle" font-size="10.5" fill="#4B525A">180° · Romano y románico</text>
-      </g>
-      <!-- Arco de herradura -->
-      <g transform="translate(230,28)">
-        <text x="85" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="#111315">Arco de herradura</text>
-        <rect x="20" y="45" width="130" height="145" fill="none" stroke="#1B3B5A" stroke-width="1.3" stroke-dasharray="5 3"/>
-        <path d="M44,190 L44,132 A46,46 0 1 1 126,132 L126,190" fill="none" stroke="#111315" stroke-width="2.5"/>
-        <circle cx="85" cy="108" r="3" fill="#1B3B5A"/>
-        <text x="85" y="212" text-anchor="middle" font-size="10.5" fill="#4B525A">&gt;180° + alfiz · Visigodo e islámico</text>
-      </g>
-      <!-- Arco peraltado -->
-      <g transform="translate(430,28)">
-        <text x="85" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="#111315">Arco peraltado</text>
-        <path d="M40,190 L40,95 A45,45 0 0 1 130,95 L130,190" fill="none" stroke="#111315" stroke-width="2.5"/>
-        <line x1="28" y1="125" x2="142" y2="125" stroke="#868E96" stroke-dasharray="4 3"/>
-        <line x1="36" y1="95" x2="134" y2="95" stroke="#1B3B5A" stroke-dasharray="4 3"/>
-        <text x="85" y="114" text-anchor="middle" font-size="8.5" fill="#1B3B5A">Peralte recto</text>
-        <text x="85" y="212" text-anchor="middle" font-size="10.5" fill="#4B525A">Flecha &gt; semiluz · Asturiano</text>
-      </g>
-      <!-- Arco apuntado -->
-      <g transform="translate(630,28)">
-        <text x="85" y="16" text-anchor="middle" font-size="13" font-weight="600" fill="#111315">Arco apuntado (ojival)</text>
-        <path d="M35,190 L35,125 Q38,72 85,48 Q132,72 135,125 L135,190" fill="none" stroke="#111315" stroke-width="2.5"/>
-        <line x1="85" y1="48" x2="85" y2="125" stroke="#1B3B5A" stroke-dasharray="4 3"/>
-        <circle cx="85" cy="48" r="3" fill="#1B3B5A"/>
-        <text x="85" y="212" text-anchor="middle" font-size="10.5" fill="#4B525A">Dos centros · Empuje vertical (Gótico)</text>
-      </g>
-    </svg>`
+    description: "Comparación fotográfica real entre los cuatro grandes sistemas de arcos y cubiertas fundamentales del temario PAU.",
+    items: [
+      {
+        label: "Arco de medio punto",
+        monument: "Acueducto de Segovia (finales siglo I – inicios siglo II d. C.)",
+        image: "assets/obras/acueducto_segovia.jpg",
+        details: "Arco semicircular de 180 grados con un único centro a la altura de la línea de imposta; base constructiva de la arquitectura romana (bóveda de cañón y arista), del Románico y del Renacimiento."
+      },
+      {
+        label: "Arco de herradura y alfiz",
+        monument: "Puerta de San Esteban, Mezquita de Córdoba (siglo VIII)",
+        image: "assets/glosario/alfiz.jpg",
+        details: "Arco ultrapasado cuya curva supera el semicírculo por debajo del centro; en el arte califal andalusí se cierra media medida del radio, alterna dovelas bícromas y se enmarca en una moldura rectangular (alfiz)."
+      },
+      {
+        label: "Arco peraltado y contrafuerte",
+        monument: "Santa María del Naranco, Oviedo (842–848)",
+        image: "assets/obras/santa_maria_naranco.jpg",
+        details: "Arco semicircular cuya flecha supera la semiluz mediante un tramo vertical recto de arranque; combinado con bóveda de cañón, arcos fajones y contrafuertes exteriores estriados en el prerrománico asturiano."
+      },
+      {
+        label: "Arco apuntado y bóveda de crucería",
+        monument: "Alzado interior y crucería gótica (claristorio y arcos ojivales)",
+        image: "assets/glosario/arco_apuntado.jpg",
+        details: "Trazado desde dos centros, canaliza los empujes más verticalmente y, unido a los nervios de la bóveda de crucería y a los arbotantes exteriores, permite desmaterializar el muro en grandes vidrieras."
+      }
+    ]
   },
   {
     id: "composicion-luz",
     title: "Composición, perspectiva y luz: del Renacimiento al Barroco",
-    description: "Contraste estructural entre la geometría estable y la luz homogénea renacentista frente a la diagonal dinámica y el tenebrismo barroco.",
-    svg: `<svg viewBox="0 0 820 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contraste compositivo entre Renacimiento y Barroco">
-      <rect width="820" height="270" fill="#F8F9FA"/>
-      <!-- Renacimiento -->
-      <g transform="translate(40,22)">
-        <text x="165" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#111315">Clasicismo renacentista (siglos XV–XVI)</text>
-        <rect x="20" y="34" width="290" height="170" fill="#FFFFFF" stroke="#111315" stroke-width="1.4"/>
-        <!-- Líneas de perspectiva lineal -->
-        <line x1="20" y1="34" x2="165" y2="112" stroke="#CED4DA" stroke-width="1"/>
-        <line x1="310" y1="34" x2="165" y2="112" stroke="#CED4DA" stroke-width="1"/>
-        <line x1="20" y1="204" x2="165" y2="112" stroke="#CED4DA" stroke-width="1"/>
-        <line x1="310" y1="204" x2="165" y2="112" stroke="#CED4DA" stroke-width="1"/>
-        <line x1="20" y1="112" x2="310" y2="112" stroke="#ADB5BD" stroke-dasharray="4 3"/>
-        <!-- Pirámide compositiva -->
-        <polygon points="165,54 88,188 242,188" fill="rgba(27,59,90,0.08)" stroke="#1B3B5A" stroke-width="1.8"/>
-        <circle cx="165" cy="112" r="4" fill="#1B3B5A"/>
-        <text x="165" y="132" text-anchor="middle" font-size="10" fill="#1B3B5A">Punto de fuga único</text>
-        <text x="165" y="226" text-anchor="middle" font-size="11" fill="#4B525A">Composición piramidal cerrada · simetría · luz homogénea</text>
-      </g>
-      <!-- Barroco -->
-      <g transform="translate(450,22)">
-        <text x="165" y="18" text-anchor="middle" font-size="13.5" font-weight="600" fill="#111315">Dinamismo y tenebrismo barroco (siglo XVII)</text>
-        <rect x="20" y="34" width="290" height="170" fill="#1E2226" stroke="#111315" stroke-width="1.4"/>
-        <!-- Haz de luz diagonal dirigido -->
-        <polygon points="295,34 310,64 112,204 42,204" fill="rgba(255,255,255,0.22)"/>
-        <line x1="295" y1="38" x2="65" y2="196" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 4"/>
-        <!-- Curva serpentinata / aspas -->
-        <path d="M72,186 C120,110 205,155 256,64" fill="none" stroke="#E9ECEF" stroke-width="2"/>
-        <circle cx="152" cy="134" r="24" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-        <text x="236" y="55" text-anchor="middle" font-size="10" fill="#FFFFFF">Luz dirigida</text>
-        <text x="165" y="226" text-anchor="middle" font-size="11" fill="#4B525A">Composición abierta diagonal · claroscuro dramático</text>
-      </g>
-    </svg>`
+    description: "Contraste directo sobre obras maestras del temario entre el orden geométrico renacentista, el tenebrismo diagonal y la perspectiva aérea barroca.",
+    items: [
+      {
+        label: "Perspectiva lineal y simetría",
+        monument: "Rafael Sanzio, La Escuela de Atenas (1509–1511)",
+        image: "assets/obras/escuela_atenas.jpg",
+        details: "Punto de fuga único central, equilibrio simétrico sereno, arquitectura monumental clásica, dibujo preciso y luz clara y homogénea que modela todas las figuras con idéntica nitidez."
+      },
+      {
+        label: "Tenebrismo y diagonal lumínica",
+        monument: "Caravaggio, La vocación de San Mateo (1599–1600)",
+        image: "assets/obras/vocacion_san_mateo.jpg",
+        details: "Naturalismo radical y foco intenso de luz dirigida en diagonal que rasga un fondo oscuro, subrayando el clímax dramático y espiritual mediante violentos contrastes de claroscuro."
+      },
+      {
+        label: "Perspectiva aérea y profundidad viva",
+        monument: "Diego Velázquez, Las Meninas (1656)",
+        image: "assets/obras/las_meninas.jpg",
+        details: "Superación de la línea rígida mediante pincelada suelta «alla prima», sucesión de focos de luz natural, atmósfera tangible entre los planos y juego espacial ilusionista que incorpora al espectador."
+      }
+    ]
   }
 ];

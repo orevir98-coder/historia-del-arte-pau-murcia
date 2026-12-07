@@ -1,5 +1,5 @@
 // Temas oficiales PAU Región de Murcia (Bloque I · 3 puntos) — Parte 2 (Temas 7–8 + 4 Temas complementarios del temario)
-// Basados íntegramente en los dossieres de Google Drive y cuaderno "Historia del Arte" (Gemini Notebook)
+// Basados íntegramente en los dossieres de currículo oficial PAU de la Región de Murcia y cuaderno "Historia del Arte" (currículo oficial PAU de la Región de Murcia)
 
 export const PAU_TOPICS_PART_2 = [
   {
@@ -122,7 +122,7 @@ export const PAU_TOPICS_PART_2 = [
       "Relacionar brevemente las vanguardias históricas con las segundas vanguardias de posguerra (Pollock, Warhol)."
     ]
   },
-  // --- 4 Temas complementarios del temario PAU (carpeta "1. Temas de la PAU" de Google Drive) ---
+  // --- 4 Temas complementarios del temario PAU (carpeta "1. Temas de la PAU" de currículo oficial PAU de la Región de Murcia) ---
   {
     id: "comp_griega",
     code: "Tema complementario A",

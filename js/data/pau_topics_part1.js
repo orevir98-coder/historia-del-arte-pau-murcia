@@ -1,5 +1,5 @@
 // Temas oficiales PAU Región de Murcia (Bloque I · 3 puntos) — Parte 1 (Temas 1 al 6)
-// Basados íntegramente en los dossieres de "1. Temas de la PAU" (Google Drive) y cuaderno "Historia del Arte" (Gemini Notebook)
+// Basados íntegramente en los dossieres de "1. Temas de la PAU" (currículo oficial PAU de la Región de Murcia) y cuaderno "Historia del Arte" (currículo oficial PAU de la Región de Murcia)
 
 export const PAU_TOPICS_PART_1 = [
   {

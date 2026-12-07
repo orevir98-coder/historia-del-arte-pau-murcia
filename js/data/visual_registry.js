@@ -1,4 +1,4 @@
-// Registro visual completo y verificado (66/66 obras con imagen real)
+// Registro visual verificado de todas las obras del catálogo (66/66 fotografías reales)
 export const VISUAL_REGISTRY = {
   "altamira": {
     "image": "assets/obras/altamira.jpg",
@@ -8,9 +8,9 @@ export const VISUAL_REGISTRY = {
   },
   "partenon": {
     "image": "assets/obras/partenon.jpg",
-    "credit": "Jebulon (2015-05-17 15:02:03) · CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Parth%C3%A9non_Ath%C3%A8nes_Gr%C3%A8ce.jpg",
-    "status": "VALIDADA"
+    "credit": "Steve Swayne (CC BY 2.0) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+    "status": "verified"
   },
   "erecteion": {
     "image": "assets/obras/erecteion.jpg",
@@ -20,9 +20,9 @@ export const VISUAL_REGISTRY = {
   },
   "doriforo": {
     "image": "assets/obras/doriforo.jpg",
-    "credit": "Paolo Villa (2024-10-02 16:12:25) · CC BY 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232522-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg",
-    "status": "VALIDADA"
+    "credit": "derivative work: tetraktys (talk) (CC BY 2.5) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Doryphoros_MAN_Napoli_Inv6011-2.jpg",
+    "status": "verified"
   },
   "laocoonte": {
     "image": "assets/obras/laocoonte.jpg",
@@ -32,15 +32,15 @@ export const VISUAL_REGISTRY = {
   },
   "teatro_cartagena": {
     "image": "assets/obras/teatro_cartagena.jpg",
-    "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "url": "https://commons.wikimedia.org/wiki/File:Teatro_Romano_Cartagena_vista_panor%C3%A1mica.jpg",
-    "status": "VALIDADA"
+    "credit": "Diego Delso (CC BY-SA 4.0) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Teatro_romano_de_Cartagena,_Espa%C3%B1a,_2022-07-16,_DD_05.jpg",
+    "status": "verified"
   },
   "coliseo": {
     "image": "assets/obras/coliseo.jpg",
-    "credit": "Ank Kumar (2015-05-26 00:42:41) · CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Colosseum_exterior_at_night,_Rome,_Italy_(Ank_Kumar)_01.jpg",
-    "status": "VALIDADA"
+    "credit": "Alessandroferri (CC BY-SA 4.0) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Colosseo_2008.jpg",
+    "status": "verified"
   },
   "panteon": {
     "image": "assets/obras/panteon.jpg",
@@ -80,15 +80,15 @@ export const VISUAL_REGISTRY = {
   },
   "santa_maria_naranco": {
     "image": "assets/obras/santa_maria_naranco.jpg",
-    "credit": "Wikimedia Commons (CC BY-SA 4.0)",
-    "url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Mar%C3%ADa_del_Naranco,_Oviedo.jpg",
-    "status": "VALIDADA"
+    "credit": "Yildori (CC BY-SA 3.0 es) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Naranco_01.jpg",
+    "status": "verified"
   },
   "mezquita_cordoba": {
     "image": "assets/obras/mezquita_cordoba.jpg",
-    "credit": "Toni Castillo Quero (2010-03-21 18:39:24) · CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
-    "status": "VALIDADA"
+    "credit": "Timor Espallargas (CC BY-SA 2.5) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mosque_Cordoba.jpg",
+    "status": "verified"
   },
   "mezquita_cordoba_planta": {
     "image": "assets/obras/mezquita_cordoba_planta.jpg",
@@ -104,9 +104,9 @@ export const VISUAL_REGISTRY = {
   },
   "patio_leones": {
     "image": "assets/obras/patio_leones.jpg",
-    "credit": "Jebulon (2014-08-06) · CC0",
-    "url": "https://commons.wikimedia.org/wiki/File:Columns_arches_Patio_de_los_Leones,_Alhambra,_Granada,_Andalusia,_Spain.jpg",
-    "status": "VALIDADA"
+    "credit": "Zarateman (CC0) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Granada_-_Alhambra,_Palacio_de_los_Leones,_Fuente_del_patio_1.jpg",
+    "status": "verified"
   },
   "san_clemente_tahull": {
     "image": "assets/obras/san_clemente_tahull.jpg",
@@ -242,9 +242,9 @@ export const VISUAL_REGISTRY = {
   },
   "imafronte_murcia": {
     "image": "assets/obras/imafronte_murcia.jpg",
-    "credit": "Galopax (2017-09-17 10:39:42) · CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Murcia_-_Plaza_del_Cardenal_Belluga.jpg",
-    "status": "VALIDADA"
+    "credit": "Hetemacaba (CC0) · Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Imafronte_de_la_Catedral_de_Murcia.jpg",
+    "status": "verified"
   },
   "oracion_huerto_salzillo": {
     "image": "assets/obras/oracion_huerto_salzillo.jpg",
