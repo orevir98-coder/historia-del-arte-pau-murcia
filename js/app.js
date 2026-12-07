@@ -2,6 +2,7 @@
 // Gestiona las 5 secciones: Periodos y esquemas, Catálogo comentado, Comparador visual, Glosario ilustrado y 4 modalidades de Tests PAU
 
 import { PERIODS, CONCEPTUAL_SCHEMAS } from "./data/periods.js";
+import { PAU_TOPICS } from "./data/pau_topics.js";
 import { ARTWORKS } from "./data/artworks.js";
 import { OFFICIAL_COMPARISONS } from "./data/comparisons.js";
 import { GLOSSARY_TERMS } from "./data/glossary.js";
@@ -10,6 +11,7 @@ import { QUIZ_QUESTIONS } from "./data/tests.js";
 const state = {
   activeSection: "periodos",
   activePeriodId: PERIODS[0].id,
+  activeTopicId: PAU_TOPICS[0].id,
   activeSchemaId: CONCEPTUAL_SCHEMAS[0].id,
   compareLeftId: "david_donatello",
   compareRightId: "david_bernini",
@@ -92,6 +94,7 @@ function initNavigation() {
   // Actualizar métricas reales de la cabecera
   el("metric-pau").textContent = String(ARTWORKS.filter((w) => w.category === "Obra PAU").length);
   el("metric-emb").textContent = String(ARTWORKS.filter((w) => w.category === "Obra destacada").length);
+  if (el("metric-topics")) el("metric-topics").textContent = String(PAU_TOPICS.length);
   el("metric-gloss").textContent = String(GLOSSARY_TERMS.length);
 }
 
@@ -134,13 +137,24 @@ function renderPeriods() {
 
   const active = PERIODS.find((x) => x.id === state.activePeriodId) || PERIODS[0];
   const works = ARTWORKS.filter((w) => w.periodId === active.id);
+  const linkedTopics = (active.linkedTopicIds || [])
+    .map((tid) => PAU_TOPICS.find((t) => t.id === tid))
+    .filter(Boolean);
+
   el("period-detail").innerHTML = `
     <h3>${escapeHtml(active.name)}</h3>
     <p class="period-meta-line">${escapeHtml(active.chronology)} · ${escapeHtml(active.pauTopic)}</p>
     <div class="period-block">
-      <h4>Marco histórico y cultural</h4>
+      <h4>Marco histórico, cultural y mecenazgo</h4>
       <p>${escapeHtml(active.context)}</p>
     </div>
+    ${active.keys && active.keys.length ? `
+    <div class="period-block">
+      <h4>Características generales esenciales</h4>
+      <ol class="period-keys-list">
+        ${active.keys.map((k) => `<li>${escapeHtml(k)}</li>`).join("")}
+      </ol>
+    </div>` : ""}
     <div class="period-block">
       <h4>Arquitectura</h4>
       <p>${escapeHtml(active.architecture)}</p>
@@ -153,12 +167,22 @@ function renderPeriods() {
       <h4>Pintura y artes figurativas</h4>
       <p>${escapeHtml(active.painting)}</p>
     </div>
+    ${active.evolution ? `
+    <div class="period-block">
+      <h4>Evolución cronológica y fases internas</h4>
+      <p>${escapeHtml(active.evolution)}</p>
+    </div>` : ""}
     <div class="period-block">
       <h4>Principales focos y autores</h4>
       <p>${escapeHtml(active.focuses)}</p>
     </div>
+    ${linkedTopics.length ? `
+    <div class="period-topics-strip">
+      <strong>Temas PAU completos vinculados.</strong>
+      ${linkedTopics.map((t) => `<button type="button" class="text-action" data-open-topic="${t.id}">Estudiar ${escapeHtml(t.code)} — ${escapeHtml(t.title)}</button>`).join("")}
+    </div>` : ""}
     <div class="period-works-strip">
-      <strong>Obras catalogadas de este periodo (${works.length}):</strong>
+      <strong>Obras catalogadas de este periodo (${works.length}).</strong>
       <div class="period-works-links">
         ${works.map((w) => `<button type="button" class="text-action" data-open-work="${w.id}">${escapeHtml(w.title)}</button>`).join("")}
       </div>
@@ -166,6 +190,113 @@ function renderPeriods() {
   `;
 
   el("period-detail").querySelectorAll("[data-open-work]").forEach((btn) => {
+    btn.addEventListener("click", () => openArtworkModal(btn.dataset.openWork));
+  });
+  el("period-detail").querySelectorAll("[data-open-topic]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.activeTopicId = btn.dataset.openTopic;
+      renderTopics();
+      switchSection("temas");
+    });
+  });
+}
+
+// =========================================================
+// SECCIÓN TEMAS PAU (BLOQUE I · 3 PUNTOS)
+// =========================================================
+function renderTopics() {
+  const listEl = el("topics-list");
+  if (!listEl) return;
+
+  const officialTopics = PAU_TOPICS.filter((t) => t.official);
+  const extraTopics = PAU_TOPICS.filter((t) => !t.official);
+
+  const renderBtn = (t) => `
+    <button type="button" class="topic-item ${t.id === state.activeTopicId ? "is-active" : ""}" data-topic="${t.id}">
+      <span class="topic-item-code">${escapeHtml(t.code)}</span>
+      <span class="topic-item-title">${escapeHtml(t.title)}</span>
+    </button>
+  `;
+
+  listEl.innerHTML = `
+    <p class="topics-group-label">Temas oficiales Bloque I (${officialTopics.length})</p>
+    ${officialTopics.map(renderBtn).join("")}
+    <p class="topics-group-label">Temas complementarios del temario (${extraTopics.length})</p>
+    ${extraTopics.map(renderBtn).join("")}
+  `;
+
+  listEl.querySelectorAll("[data-topic]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.activeTopicId = btn.dataset.topic;
+      renderTopics();
+      if (window.innerWidth <= 820) {
+        el("topic-detail").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  });
+
+  const active = PAU_TOPICS.find((t) => t.id === state.activeTopicId) || PAU_TOPICS[0];
+  const linkedWorks = (active.linkedWorkIds || [])
+    .map((id) => ARTWORKS.find((w) => w.id === id))
+    .filter(Boolean);
+
+  el("topic-detail").innerHTML = `
+    <span class="topic-badge">${active.official ? "Tema oficial PAU Región de Murcia · Bloque I (3 puntos)" : "Tema complementario del temario PAU · Bloque I"}</span>
+    <h3>${escapeHtml(active.code)} — ${escapeHtml(active.title)}</h3>
+    <p class="topic-meta">${escapeHtml(active.chronology)} · ${escapeHtml(getPeriodName(active.periodId))}</p>
+
+    <div class="topic-prompt-box">
+      <strong>Enunciado tipo examen PAU.</strong> ${escapeHtml(active.examPrompt)}
+    </div>
+
+    ${linkedWorks.length ? `
+    <div class="topic-linked-works">
+      <h4>Láminas vinculadas a este tema (pulsa para abrir su comentario completo)</h4>
+      <div class="topic-works-row">
+        ${linkedWorks.map((w) => `
+          <button type="button" class="topic-work-chip" data-open-work="${w.id}">
+            <div class="topic-work-chip-img"><img src="${escapeHtml(w.image)}" alt="${escapeHtml(w.title)}" loading="lazy" /></div>
+            <span class="topic-work-chip-label">${escapeHtml(w.title)}</span>
+          </button>
+        `).join("")}
+      </div>
+    </div>` : ""}
+
+    <div class="topic-section">
+      <h4>${escapeHtml(active.partA.heading)}</h4>
+      ${active.partA.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+    </div>
+
+    <div class="topic-section">
+      <h4>${escapeHtml(active.partB.heading)}</h4>
+      ${active.partB.subsections.map((s) => `
+        <div class="topic-subsection">
+          <h5>${escapeHtml(s.title)}</h5>
+          <p>${escapeHtml(s.text)}</p>
+        </div>
+      `).join("")}
+    </div>
+
+    <div class="topic-section">
+      <h4>${escapeHtml(active.partC.heading)}</h4>
+      ${active.partC.subsections.map((s) => `
+        <div class="topic-subsection">
+          <h5>${escapeHtml(s.title)}</h5>
+          <p>${escapeHtml(s.text)}</p>
+        </div>
+      `).join("")}
+      ${active.partC.conclusion ? `<div class="topic-conclusion"><strong>Conclusión y trascendencia.</strong> ${escapeHtml(active.partC.conclusion)}</div>` : ""}
+    </div>
+
+    <div class="topic-checklist">
+      <h4>Claves imprescindibles para obtener la máxima puntuación en la PAU</h4>
+      <ol>
+        ${active.examChecklist.map((c) => `<li>${escapeHtml(c)}</li>`).join("")}
+      </ol>
+    </div>
+  `;
+
+  el("topic-detail").querySelectorAll("[data-open-work]").forEach((btn) => {
     btn.addEventListener("click", () => openArtworkModal(btn.dataset.openWork));
   });
 }
@@ -935,6 +1066,7 @@ function renderCommentaryTrainer() {
 function boot() {
   initNavigation();
   renderPeriods();
+  renderTopics();
   renderSchemas();
   initCatalog();
   initModalAndLightbox();

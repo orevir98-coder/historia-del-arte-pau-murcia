@@ -23,6 +23,7 @@
       </button>
       <nav class="main-nav" id="main-nav" aria-label="Secciones principales">
         <button type="button" class="nav-link is-active" data-section="periodos">Periodos y estilos</button>
+        <button type="button" class="nav-link" data-section="temas">Temas PAU</button>
         <button type="button" class="nav-link" data-section="catalogo">Catálogo de obras</button>
         <button type="button" class="nav-link" data-section="comparador">Comparador visual</button>
         <button type="button" class="nav-link" data-section="glosario">Glosario ilustrado</button>
@@ -36,7 +37,7 @@
     <section class="masthead" aria-label="Resumen de contenidos">
       <div class="masthead-text">
         <h1>Historia del arte</h1>
-        <p class="masthead-lead">Guía de estudio de Historia del arte para la PAU de la Región de Murcia: 14 bloques estilísticos, 66 obras comentadas, 8 comparativas oficiales, glosario ilustrado y simuladores de examen.</p>
+        <p class="masthead-lead">Guía de estudio de Historia del arte para la PAU de la Región de Murcia: 14 periodos detallados, 12 temas PAU completos, 66 obras comentadas, 8 comparativas oficiales, glosario ilustrado y simuladores de examen.</p>
       </div>
       <dl class="masthead-metrics" aria-label="Cifras del catálogo">
         <div>
@@ -48,8 +49,8 @@
           <dd id="metric-emb">10</dd>
         </div>
         <div>
-          <dt>Comparativas PAU</dt>
-          <dd>8</dd>
+          <dt>Temas PAU</dt>
+          <dd id="metric-topics">12</dd>
         </div>
         <div>
           <dt>Términos oficiales</dt>
@@ -78,6 +79,21 @@
           <div id="schema-tabs" class="segmented-control" role="tablist" aria-label="Selector de esquemas visuales"></div>
         </div>
         <div id="schema-stage" class="schema-stage"></div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN TEMAS PAU (Bloque I · 3 puntos) -->
+    <section id="section-temas" class="app-section" aria-labelledby="heading-temas" hidden>
+      <div class="section-head">
+        <h2 id="heading-temas">Temas de la PAU (Bloque I · 3 puntos)</h2>
+        <p>Desarrollo completo y estructurado conforme a los criterios de corrección de la Región de Murcia: los 8 temas oficiales recomendados y 4 temas complementarios del temario, cada uno vinculado a sus láminas comentadas.</p>
+      </div>
+
+      <div class="topics-layout">
+        <aside class="topics-rail" aria-label="Índice de temas PAU">
+          <div id="topics-list" class="topics-list"></div>
+        </aside>
+        <article id="topic-detail" class="topic-detail" aria-live="polite"></article>
       </div>
     </section>
 
